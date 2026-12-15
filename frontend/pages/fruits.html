@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Learn Fruits | Little Kids</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/fruits.css">
+
+    <style>
+        .lesson-page {
+            max-width: 1200px;
+            margin: auto;
+            padding: 35px 20px 60px;
+            text-align: center;
+        }
+
+        .lesson-heading {
+            font-size: 38px;
+            color: #6c4ab6;
+            margin-bottom: 10px;
+        }
+
+        .lesson-description {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .home-button {
+            display: inline-block;
+            background: #6c4ab6;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+
+        .fruits-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+        }
+
+        .fruit-card {
+            min-height: 235px;
+            padding: 20px;
+            border: 3px solid #f8e5d5;
+            border-radius: 25px;
+            background: #fff8ed;
+            cursor: pointer;
+            font-family: inherit;
+            transition: transform 0.25s, box-shadow 0.25s;
+        }
+
+        .fruit-card:hover {
+            transform: translateY(-7px) scale(1.02);
+            box-shadow: 0 8px 20px #00000018;
+        }
+
+        .fruit-emoji {
+            font-size: 75px;
+            margin-bottom: 12px;
+        }
+
+        .fruit-name {
+            font-size: 24px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .listen-text {
+            display: block;
+            margin-top: 8px;
+            color: #777;
+            font-size: 14px;
+        }
+
+        @media (max-width: 900px) {
+            .fruits-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (max-width: 650px) {
+            .fruits-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .lesson-heading {
+                font-size: 29px;
+            }
+        }
+
+        @media (max-width: 380px) {
+            .fruits-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="container header-content">
+            <a href="../index.html" class="logo">🌈 Little Kids</a>
+
+            <nav class="main-nav">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#learning">Learning</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="lesson-page">
+
+        <a href="../index.html" class="home-button">
+            ← Back to Home
+        </a>
+
+        <h1 class="lesson-heading">🍓 Let's Learn Fruits!</h1>
+
+        <p class="lesson-description">
+            Discover yummy fruits and learn their names.
+            Tap any fruit to listen!
+        </p>
+
+        <div class="fruits-grid" id="fruitsGrid">
+            <!-- Fruit cards will appear here -->
+        </div>
+
+    </main>
+
+    <script src="../js/api.js"></script>
+<script src="../js/audio.js"></script>
+<script src="../js/profile.js"></script>
+<script src="../js/progress.js"></script>
+<script src="../js/fruits.js"></script>
+
+</body>
+</html>

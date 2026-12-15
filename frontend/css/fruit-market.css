@@ -1,0 +1,428 @@
+
+/* =====================================
+   LITTLE KIDS - FRUIT MARKET
+===================================== */
+
+.fruit-market-page {
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(180deg, #fff5dc, #e8f8e8);
+    font-family: 'Poppins', 'Arial', sans-serif;
+    color: #46516b;
+}
+
+/* HEADER */
+
+.fruit-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 5%;
+    background: white;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+}
+
+.fruit-header h2 {
+    margin: 0;
+    color: #e47a37;
+    font-size: 22px;
+}
+
+.fruit-back {
+    text-decoration: none;
+    color: #b65c29;
+    background: #fff0df;
+    padding: 10px 16px;
+    border-radius: 25px;
+    font-weight: 700;
+}
+
+.fruit-stars {
+    background: #fff3c4;
+    color: #946c00;
+    padding: 10px 16px;
+    border-radius: 25px;
+    font-weight: 800;
+}
+
+/* MAIN */
+
+.fruit-container {
+    width: 92%;
+    max-width: 1050px;
+    margin: 30px auto;
+}
+
+/* MISSION PANEL */
+
+.fruit-mission {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background: linear-gradient(120deg, #ffcf91, #ffb7ae);
+    border-radius: 25px;
+    padding: 25px 35px;
+    box-shadow: 0 8px 20px rgba(200, 130, 80, 0.12);
+}
+
+.fruit-character {
+    font-size: 85px;
+    animation: monkeyBounce 2s ease-in-out infinite;
+}
+
+@keyframes monkeyBounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+.fruit-label {
+    color: #a45a30;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    margin: 0 0 7px;
+}
+
+.fruit-mission h1 {
+    font-size: 30px;
+    color: #a64c35;
+    margin: 0 0 8px;
+}
+
+.fruit-mission p:last-child {
+    margin: 0;
+    color: #895c49;
+    line-height: 1.6;
+}
+
+/* GAME AREA */
+
+.fruit-game {
+    margin-top: 25px;
+    padding: 25px;
+    background: white;
+    border-radius: 25px;
+    box-shadow: 0 8px 22px rgba(100, 120, 80, 0.09);
+}
+
+.fruit-counter {
+    display: inline-block;
+    background: #fff0dd;
+    color: #bd6a35;
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* MARKET SCENE */
+
+.fruit-scene {
+    min-height: 410px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 22px;
+    border: 5px solid #e7bb87;
+    background: linear-gradient(
+        to bottom,
+        #c8efff 0%,
+        #e3f7ff 53%,
+        #d9a66d 53%,
+        #c78c54 100%
+    );
+}
+
+/* MARKET SIGN */
+
+.market-sign {
+    position: absolute;
+    top: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #fff1b5;
+    color: #a45a2b;
+    padding: 10px 24px;
+    border: 3px solid #e5a95f;
+    border-radius: 12px;
+    font-size: 17px;
+    font-weight: 900;
+    white-space: nowrap;
+    z-index: 2;
+}
+
+.market-awning {
+    position: absolute;
+    top: 65px;
+    left: 0;
+    width: 100%;
+    height: 25px;
+    text-align: center;
+    background: #fff3cf;
+    font-size: 19px;
+    overflow: hidden;
+}
+
+/* FRUIT SHELF */
+
+.fruit-shelf {
+    position: absolute;
+    top: 225px;
+    left: 5%;
+    width: 90%;
+    height: 12px;
+    background: #9d6039;
+    border-radius: 5px;
+    box-shadow: 0 12px 0 #b9784c;
+}
+
+/* CLICKABLE FRUITS */
+
+.fruit-object {
+    position: absolute;
+    z-index: 3;
+    width: 78px;
+    height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid rgba(255,255,255,0.9);
+    border-radius: 20px;
+    background: rgba(255,255,255,0.8);
+    font-size: 48px;
+    cursor: pointer;
+    box-shadow: 0 5px 12px rgba(100,70,40,0.13);
+    transition: transform 0.2s, background 0.2s;
+}
+
+.fruit-object:hover {
+    transform: scale(1.15);
+    background: white;
+}
+
+.fruit-object:focus-visible {
+    outline: 4px solid #e47a37;
+    outline-offset: 3px;
+}
+
+/* FRUIT POSITIONS */
+
+.fruit-object[data-fruit="1"] {
+    top: 115px;
+    left: 10%;
+}
+
+.fruit-object[data-fruit="2"] {
+    top: 115px;
+    left: 37%;
+}
+
+.fruit-object[data-fruit="3"] {
+    top: 115px;
+    right: 10%;
+}
+
+.fruit-object[data-fruit="4"] {
+    top: 270px;
+    left: 10%;
+}
+
+.fruit-object[data-fruit="5"] {
+    top: 270px;
+    left: 43%;
+}
+
+.fruit-object[data-fruit="6"] {
+    top: 270px;
+    right: 10%;
+}
+
+/* MARKET COUNTER */
+
+.market-counter {
+    position: absolute;
+    bottom: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 28px;
+    pointer-events: none;
+}
+
+/* FEEDBACK */
+
+.fruit-feedback {
+    text-align: center;
+    font-size: 17px;
+    font-weight: 700;
+    color: #c36a35;
+    min-height: 28px;
+    margin: 20px 0 12px;
+}
+
+.fruit-listen {
+    display: block;
+    margin: 0 auto;
+    border: none;
+    border-radius: 25px;
+    background: #fff0dd;
+    color: #bd6a35;
+    padding: 12px 23px;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.fruit-listen:hover {
+    background: #ffe1bd;
+}
+
+/* COMPLETION */
+
+.fruit-completion {
+    text-align: center;
+    background: #fff5c9;
+    padding: 35px 20px;
+    margin-top: 25px;
+    border-radius: 25px;
+    box-shadow: 0 8px 20px rgba(150, 120, 50, 0.1);
+}
+
+.fruit-completion[hidden] {
+    display: none;
+}
+
+.fruit-completion > div {
+    font-size: 55px;
+}
+
+.fruit-completion h2 {
+    color: #c36a35;
+    font-size: 28px;
+}
+
+.fruit-completion p {
+    color: #806b5b;
+}
+
+.fruit-completion button,
+.fruit-completion a {
+    display: inline-block;
+    margin: 8px;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 25px;
+    background: #e47a37;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .fruit-header {
+        flex-wrap: wrap;
+        padding: 13px;
+    }
+
+    .fruit-header h2 {
+        font-size: 17px;
+    }
+
+    .fruit-back,
+    .fruit-stars {
+        font-size: 12px;
+        padding: 8px 11px;
+    }
+
+    .fruit-container {
+        margin: 18px auto;
+    }
+
+    .fruit-mission {
+        padding: 20px;
+        gap: 12px;
+    }
+
+    .fruit-character {
+        font-size: 60px;
+    }
+
+    .fruit-mission h1 {
+        font-size: 22px;
+    }
+
+    .fruit-mission p:last-child {
+        font-size: 13px;
+    }
+
+    .fruit-game {
+        padding: 14px;
+    }
+
+    .fruit-scene {
+        min-height: 380px;
+    }
+
+    .market-sign {
+        font-size: 12px;
+        padding: 8px 12px;
+    }
+
+    .market-awning {
+        top: 58px;
+    }
+
+    .fruit-shelf {
+        top: 205px;
+    }
+
+    .fruit-object {
+        width: 58px;
+        height: 58px;
+        font-size: 35px;
+        border-radius: 16px;
+    }
+
+    .fruit-object[data-fruit="1"] {
+        top: 105px;
+        left: 5%;
+    }
+
+    .fruit-object[data-fruit="2"] {
+        top: 105px;
+        left: 39%;
+    }
+
+    .fruit-object[data-fruit="3"] {
+        top: 105px;
+        right: 5%;
+    }
+
+    .fruit-object[data-fruit="4"] {
+        top: 235px;
+        left: 5%;
+    }
+
+    .fruit-object[data-fruit="5"] {
+        top: 235px;
+        left: 39%;
+    }
+
+    .fruit-object[data-fruit="6"] {
+        top: 235px;
+        right: 5%;
+    }
+
+    .fruit-feedback {
+        font-size: 14px;
+    }
+}

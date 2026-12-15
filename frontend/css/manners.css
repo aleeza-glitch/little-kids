@@ -1,0 +1,578 @@
+
+/* =====================================
+   LITTLE KIDS - GOOD MANNERS ANIMATIONS
+===================================== */
+
+.manners-page {
+    padding: 25px;
+}
+
+/* Main heading */
+
+.manners-page h1 {
+    text-align: center;
+    color: #6546A5;
+    font-size: 36px;
+    animation: titleFloat 3s ease-in-out infinite;
+}
+
+.manners-page .intro {
+    text-align: center;
+    font-size: 17px;
+    color: #666;
+}
+
+/* =====================================
+   MANNERS CARDS
+===================================== */
+
+#mannersGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.manner-card {
+    background: var(--card-color, #fff);
+    border-radius: 25px;
+    padding: 25px 20px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: cardAppear 0.7s ease both;
+    overflow: hidden;
+}
+
+.manner-card:hover {
+    transform: translateY(-12px) scale(1.03);
+    box-shadow: 0 15px 28px rgba(0,0,0,0.15);
+}
+
+.manner-card-emoji {
+    font-size: 65px;
+    display: inline-block;
+    animation: characterBounce 2s ease-in-out infinite;
+}
+
+.manner-card h3 {
+    color: #49376E;
+    font-size: 21px;
+    margin: 15px 0 8px;
+}
+
+.manner-card p {
+    color: #555;
+    line-height: 1.5;
+}
+
+.manner-start-btn {
+    background: #7655C7;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 22px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: 0.3s;
+}
+
+.manner-start-btn:hover {
+    background: #5738A5;
+    transform: scale(1.08);
+}
+
+/* =====================================
+   STORY AREA
+===================================== */
+
+#mannerPlayArea {
+    margin-top: 25px;
+}
+
+.manner-story-wrapper {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    padding: 20px;
+    background: #fff;
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+.manner-back-btn {
+    display: block;
+    margin-bottom: 20px;
+    background: #eee7ff;
+    color: #6546A5;
+    border: none;
+    border-radius: 25px;
+    padding: 10px 18px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.manner-story-title {
+    color: #6546A5;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* =====================================
+   STORY PROGRESS
+===================================== */
+
+.manner-progress {
+    height: 12px;
+    background: #eee;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 20px 0 10px;
+}
+
+.manner-progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #8B65E8, #FF9BCB);
+    border-radius: 20px;
+    transition: width 0.5s ease;
+}
+
+.manner-scene-count {
+    color: #777;
+    font-weight: bold;
+}
+
+/* =====================================
+   ANIMATED STORY SCENE
+===================================== */
+
+.manner-scene {
+    min-height: 280px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 25px;
+    background: linear-gradient(#BCE9FF 0%, #E5F8FF 70%, #B9E9AE 70%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.manner-scene-sun {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    font-size: 45px;
+    animation: sunRotate 12s linear infinite;
+}
+
+.manner-scene-cloud {
+    position: absolute;
+    font-size: 45px;
+    opacity: 0.85;
+}
+
+.cloud-one {
+    top: 35px;
+    left: 10%;
+    animation: cloudMove 8s ease-in-out infinite alternate;
+}
+
+.cloud-two {
+    top: 80px;
+    right: 15%;
+    animation: cloudMove 10s ease-in-out infinite alternate-reverse;
+}
+
+.manner-characters {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 45px 15px 35px;
+}
+
+.manner-character {
+    display: inline-block;
+    font-size: clamp(55px, 9vw, 85px);
+    animation: characterBounce 1.8s ease-in-out infinite;
+    filter: drop-shadow(0 7px 4px rgba(0,0,0,0.12));
+}
+
+.character-2 {
+    animation-delay: 0.2s;
+}
+
+.character-3 {
+    animation-delay: 0.4s;
+}
+
+.character-4 {
+    animation-delay: 0.6s;
+}
+
+.character-5 {
+    animation-delay: 0.8s;
+}
+
+.manner-ground {
+    position: absolute;
+    bottom: 7px;
+    width: 100%;
+    font-size: 25px;
+    animation: flowerSway 3s ease-in-out infinite;
+}
+
+/* =====================================
+   STORY TEXT
+===================================== */
+
+.manner-story-text {
+    background: #FFF5D9;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 20px 0;
+    animation: textAppear 0.6s ease;
+}
+
+.manner-story-text p {
+    color: #51412C;
+    font-size: 19px;
+    line-height: 1.7;
+    font-weight: 600;
+}
+
+/* =====================================
+   AUDIO BUTTONS
+===================================== */
+
+.manner-audio-controls,
+.manner-navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.manner-audio-controls button,
+.manner-navigation button {
+    border: none;
+    border-radius: 30px;
+    padding: 12px 18px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.manner-audio-controls button {
+    background: #E9DEFF;
+    color: #563B98;
+}
+
+.manner-navigation button {
+    background: #7655C7;
+    color: white;
+}
+
+.manner-audio-controls button:hover,
+.manner-navigation button:hover {
+    transform: translateY(-4px) scale(1.04);
+}
+
+.manner-navigation button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* =====================================
+   QUIZ
+===================================== */
+
+.manner-quiz {
+    background: #FFF7DF;
+    border-radius: 25px;
+    padding: 30px 20px;
+    animation: textAppear 0.6s ease;
+}
+
+.quiz-emoji {
+    font-size: 65px;
+    animation: characterBounce 1.5s infinite;
+}
+
+.manner-quiz h2 {
+    color: #6546A5;
+}
+
+.manner-question {
+    font-size: 20px;
+    font-weight: bold;
+    color: #444;
+    margin: 25px 0;
+}
+
+.manner-options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    max-width: 650px;
+    margin: auto;
+}
+
+.manner-option {
+    background: white;
+    border: 3px solid #D9C9FF;
+    border-radius: 18px;
+    padding: 17px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.manner-option:hover:not(:disabled) {
+    background: #E9DEFF;
+    transform: scale(1.05);
+}
+
+.manner-option:disabled {
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+/* =====================================
+   QUIZ FEEDBACK
+===================================== */
+
+.manner-correct,
+.manner-wrong {
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 20px;
+    animation: textAppear 0.5s ease;
+}
+
+.manner-correct {
+    background: #D9F8DF;
+    color: #26733A;
+}
+
+.manner-wrong {
+    background: #FFE5E5;
+    color: #A33B3B;
+}
+
+.feedback-emoji {
+    font-size: 55px;
+    animation: characterBounce 1s infinite;
+}
+
+.manner-correct button,
+.manner-wrong button {
+    border: none;
+    background: #7655C7;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+/* =====================================
+   COMPLETION
+===================================== */
+
+.manner-completion {
+    background: #FFF2CC;
+    border-radius: 25px;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+.completion-stars {
+    font-size: 40px;
+    animation: starTwinkle 1.2s infinite alternate;
+}
+
+.completion-trophy {
+    font-size: 90px;
+    animation: trophyDance 1.5s ease-in-out infinite;
+}
+
+.manner-completion h2 {
+    color: #7655C7;
+    font-size: 30px;
+}
+
+.manner-completion p {
+    font-size: 17px;
+    color: #555;
+}
+
+.manner-completion button {
+    background: #7655C7;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 14px 24px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+/* =====================================
+   ANIMATION KEYFRAMES
+===================================== */
+
+@keyframes characterBounce {
+    0%, 100% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    50% {
+        transform: translateY(-15px) rotate(4deg);
+    }
+}
+
+@keyframes cloudMove {
+    from {
+        transform: translateX(-10px);
+    }
+
+    to {
+        transform: translateX(25px);
+    }
+}
+
+@keyframes sunRotate {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes flowerSway {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-5px);
+    }
+}
+
+@keyframes titleFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-7px);
+    }
+}
+
+@keyframes cardAppear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes textAppear {
+    from {
+        opacity: 0;
+        transform: scale(0.94);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes starTwinkle {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.15);
+    }
+}
+
+@keyframes trophyDance {
+    0%, 100% {
+        transform: rotate(-8deg) scale(1);
+    }
+
+    50% {
+        transform: rotate(8deg) scale(1.12);
+    }
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 600px) {
+
+    .manners-page {
+        padding: 12px;
+    }
+
+    .manners-page h1 {
+        font-size: 27px;
+    }
+
+    .manner-story-wrapper {
+        padding: 12px;
+    }
+
+    .manner-story-title {
+        font-size: 22px;
+    }
+
+    .manner-scene {
+        min-height: 230px;
+    }
+
+    .manner-character {
+        font-size: 55px;
+    }
+
+    .manner-story-text p {
+        font-size: 16px;
+    }
+
+    .manner-audio-controls button,
+    .manner-navigation button {
+        padding: 10px 13px;
+        font-size: 12px;
+    }
+}
+
+/* Respect reduced-motion settings */
+
+@media (prefers-reduced-motion: reduce) {
+    .manner-card,
+    .manner-character,
+    .manner-scene *,
+    .manner-completion *,
+    .manner-quiz * {
+        animation: none !important;
+        transition: none !important;
+    }
+}

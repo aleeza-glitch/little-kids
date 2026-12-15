@@ -1,0 +1,427 @@
+
+* {
+    box-sizing: border-box;
+}
+
+.playground-page {
+    margin: 0;
+    min-height: 100vh;
+    background: #f2f0ff;
+    font-family: Arial, sans-serif;
+    color: #493b75;
+}
+
+.playground-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 15px 5%;
+    background: white;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.back-button,
+.back-discovery-button {
+    text-decoration: none;
+    color: white;
+    background: #7054c5;
+    padding: 11px 18px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+.game-logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #5941a9;
+}
+
+.game-stars {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #d18b00;
+}
+
+.playground-container {
+    max-width: 1100px;
+    padding: 25px 18px;
+    margin: auto;
+}
+
+.mission-panel {
+    background: white;
+    padding: 25px;
+    border-radius: 22px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.07);
+    margin-bottom: 25px;
+}
+
+.mission-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.mission-icon {
+    font-size: 3.5rem;
+}
+
+.mission-title h1 {
+    color: #5941a9;
+    font-size: 2rem;
+    margin: 0 0 7px;
+}
+
+.mission-title p {
+    margin: 0;
+    color: #777;
+}
+
+.mission-instruction {
+    margin-top: 22px;
+    padding: 20px;
+    background: #fff0e7;
+    border-radius: 18px;
+}
+
+.mission-instruction h2 {
+    color: #c0392b;
+    font-size: 1.7rem;
+    margin: 0 0 10px;
+}
+
+.mission-instruction p {
+    line-height: 1.5;
+}
+
+.target-counter {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.target-counter span {
+    font-size: 2rem;
+}
+
+.target-counter strong {
+    margin-left: 10px;
+    color: #5941a9;
+}
+
+.listen-button {
+    margin-top: 18px;
+    border: none;
+    background: #5941a9;
+    color: white;
+    border-radius: 25px;
+    padding: 13px 23px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.listen-button:hover,
+.play-again-button:hover {
+    background: #412e8a;
+}
+
+.playground-scene {
+    overflow: hidden;
+    border: 7px solid white;
+    border-radius: 25px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.scene-heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background: #b9eaff;
+    padding: 15px;
+}
+
+.scene-heading h2 {
+    color: #2873a0;
+    margin: 0;
+}
+
+.scene-heading span {
+    font-size: 2rem;
+}
+
+.scene-sky {
+    min-height: 430px;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(#91dafa 0%, #c9f1ff 70%, #b9edb1 70%);
+}
+
+.scene-sun {
+    position: absolute;
+    top: 15px;
+    right: 7%;
+    font-size: 3.5rem;
+}
+
+.scene-cloud {
+    position: absolute;
+    font-size: 3.5rem;
+}
+
+.cloud-one {
+    top: 30px;
+    left: 12%;
+}
+
+.cloud-two {
+    top: 75px;
+    left: 45%;
+}
+
+.scene-tree {
+    position: absolute;
+    font-size: 4rem;
+    z-index: 1;
+}
+
+.tree-one {
+    left: 3%;
+    bottom: 110px;
+}
+
+.tree-two {
+    right: 4%;
+    bottom: 115px;
+}
+
+.scene-flower {
+    position: absolute;
+    font-size: 2.3rem;
+    z-index: 2;
+}
+
+.flower-one {
+    left: 20%;
+    bottom: 18px;
+}
+
+.flower-two {
+    right: 20%;
+    bottom: 20px;
+}
+
+.scene-ground {
+    position: absolute;
+    height: 130px;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #83d67b;
+    border-top: 5px solid #6ac568;
+    z-index: 0;
+}
+
+.scene-objects {
+    position: absolute;
+    z-index: 3;
+    top: 130px;
+    left: 12%;
+    right: 12%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    justify-items: center;
+}
+
+.play-object {
+    width: 78px;
+    height: 78px;
+    border: 3px solid white;
+    border-radius: 22px;
+    background: #fff;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.12);
+    font-size: 2.7rem;
+    cursor: pointer;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+.play-object:hover {
+    transform: scale(1.15) rotate(-5deg);
+}
+
+.play-object.found {
+    opacity: 0.45;
+    border-color: #28a745;
+    transform: scale(0.9);
+    cursor: default;
+}
+
+.play-object.wrong {
+    animation: wrongShake 0.35s;
+    border-color: #ed5757;
+}
+
+@keyframes wrongShake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-7px); }
+    75% { transform: translateX(7px); }
+}
+
+.scene-slide,
+.scene-bench,
+.scene-kite {
+    position: absolute;
+    z-index: 2;
+    font-size: 3.5rem;
+}
+
+.scene-slide {
+    left: 4%;
+    bottom: 25px;
+}
+
+.scene-bench {
+    right: 5%;
+    bottom: 20px;
+}
+
+.scene-kite {
+    right: 28%;
+    top: 45px;
+}
+
+.game-feedback {
+    margin-top: 20px;
+    background: white;
+    padding: 20px;
+    border-radius: 18px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.game-progress {
+    margin-top: 18px;
+    background: #eee9ff;
+    height: 13px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-track {
+    width: 100%;
+    height: 100%;
+}
+
+#progressFill {
+    width: 0%;
+    height: 100%;
+    background: #46bd72;
+    border-radius: 20px;
+    transition: width 0.4s;
+}
+
+.completion-panel {
+    margin-top: 25px;
+    padding: 35px 20px;
+    text-align: center;
+    background: #e8f9e9;
+    border-radius: 25px;
+    border: 3px solid #9ce0a7;
+}
+
+.completion-panel.hidden {
+    display: none;
+}
+
+.celebration-icon {
+    font-size: 4rem;
+}
+
+.completion-panel h2 {
+    color: #26934a;
+    font-size: 2rem;
+}
+
+.earned-stars {
+    font-size: 2.5rem;
+    margin: 15px;
+}
+
+.play-again-button {
+    display: block;
+    margin: 20px auto;
+    padding: 13px 25px;
+    background: #5941a9;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.back-discovery-button {
+    display: inline-block;
+    background: #249c5a;
+}
+
+@media (max-width: 650px) {
+    .playground-header {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .mission-title h1 {
+        font-size: 1.6rem;
+    }
+
+    .scene-sky {
+        min-height: 470px;
+    }
+
+    .scene-objects {
+        top: 145px;
+        left: 4%;
+        right: 4%;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 16px 8px;
+    }
+
+    .play-object {
+        width: 62px;
+        height: 62px;
+        font-size: 2rem;
+        border-radius: 17px;
+    }
+
+    .scene-tree {
+        font-size: 3rem;
+    }
+
+    .scene-slide,
+    .scene-bench,
+    .scene-kite {
+        font-size: 2.5rem;
+    }
+
+    .target-counter {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 380px) {
+    .play-object {
+        width: 54px;
+        height: 54px;
+        font-size: 1.8rem;
+    }
+
+    .scene-objects {
+        gap: 14px 5px;
+    }
+}

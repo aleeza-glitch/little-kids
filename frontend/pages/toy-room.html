@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Toy Room Adventure | Little Kids</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/toy-room.css">
+</head>
+
+<body class="toy-room-page">
+
+    <header class="toy-header">
+        <a href="discovery.html" class="toy-back">← Back to Discoveries</a>
+        <h2>🧸 Toy Room Adventure</h2>
+        <div class="toy-stars">⭐ <span id="toyStars">0</span></div>
+    </header>
+
+    <main class="toy-container">
+
+        <section class="toy-mission">
+            <div class="toy-character">🐻</div>
+
+            <div>
+                <p class="toy-label">YOUR MISSION</p>
+                <h1>Let's Find the Toys!</h1>
+                <p>Tap on 3 toys in the room to help Teddy!</p>
+            </div>
+        </section>
+
+        <section class="toy-game">
+
+            <div class="toy-counter">
+                Toys found: <strong id="toyCount">0</strong> / 3
+            </div>
+
+            <div class="toy-scene">
+
+                <div class="toy-window">☀️</div>
+                <div class="toy-shelf">🧸 📚 🚂</div>
+
+                <button class="toy-object" data-toy="1" aria-label="Teddy bear">🧸</button>
+                <button class="toy-object" data-toy="2" aria-label="Toy train">🚂</button>
+                <button class="toy-object" data-toy="3" aria-label="Toy car">🚗</button>
+                <button class="toy-object" data-toy="4" aria-label="Ball">⚽</button>
+                <button class="toy-object" data-toy="5" aria-label="Book">📚</button>
+                <button class="toy-object" data-toy="6" aria-label="Flower">🌼</button>
+
+                <div class="toy-rug">🏠</div>
+
+            </div>
+
+            <p id="toyFeedback" class="toy-feedback" aria-live="polite">
+                Find any 3 toys! Tap on them.
+            </p>
+
+            <button id="toyListen" class="toy-listen">
+                🔊 Listen to Mission
+            </button>
+
+        </section>
+
+        <section id="toyComplete" class="toy-completion" hidden>
+            <div>🎉 ⭐ 🥳</div>
+            <h2>Amazing! You did it!</h2>
+            <p>You found all 3 toys. Great job, little explorer!</p>
+            <button id="toyPlayAgain">Play Again ↻</button>
+            <a href="discovery.html">Explore More Worlds →</a>
+        </section>
+
+    </main>
+
+    <script src="../js/toy-room.js"></script>
+
+</body>
+</html>

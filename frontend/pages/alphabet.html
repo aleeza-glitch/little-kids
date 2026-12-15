@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Learn Alphabets | Little Kids</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/animations.css">
+
+    <style>
+        .lesson-page {
+            padding: 45px 6%;
+            min-height: 80vh;
+        }
+
+        .lesson-heading {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .lesson-heading h1 {
+            font-size: 45px;
+            color: #7357e8;
+        }
+
+        .lesson-heading p {
+            font-size: 20px;
+            color: #655f78;
+        }
+
+        .home-button {
+            display: inline-block;
+            margin-bottom: 25px;
+            padding: 10px 22px;
+            background: #7357e8;
+            color: white;
+            border-radius: 25px;
+            font-size: 17px;
+            font-weight: 700;
+        }
+
+        .alphabet-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 22px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .letter-card {
+            min-height: 220px;
+            border: 3px solid #e4dcff;
+            border-radius: 25px;
+            background: #f1edff;
+            cursor: pointer;
+            font-family: inherit;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 15px;
+            transition: 0.3s;
+        }
+
+        .letter-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 10px 25px #7357e833;
+        }
+
+        .letter-card strong {
+            font-size: 65px;
+            color: #7357e8;
+            line-height: 1.1;
+        }
+
+        .letter-card .letter-word {
+            font-size: 23px;
+            font-weight: 800;
+            color: #35304d;
+        }
+
+        .letter-card .letter-emoji {
+            font-size: 65px;
+        }
+
+        @media (max-width: 700px) {
+            .alphabet-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 12px;
+            }
+
+            .lesson-heading h1 {
+                font-size: 34px;
+            }
+
+            .letter-card {
+                min-height: 190px;
+            }
+
+            .letter-card strong {
+                font-size: 55px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="main-header">
+        <a href="../index.html" class="logo">🌈 Little Kids</a>
+
+        <nav class="main-nav">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#learning">Learning</a>
+            <a href="../index.html#games">Games</a>
+        </nav>
+    </header>
+
+    <main class="lesson-page">
+
+        <a href="../index.html" class="home-button">
+            ← Back to Home
+        </a>
+
+        <div class="lesson-heading">
+            <h1>🔤 Let's Learn A to Z!</h1>
+            <p>Tap any letter to listen and learn.</p>
+        </div>
+
+        <div class="alphabet-grid" id="alphabetGrid">
+            <!-- Alphabet cards will appear here -->
+        </div>
+
+    </main>
+
+    <footer class="main-footer">
+        <p>🌈 Little Kids - Learn, Play and Grow!</p>
+    </footer>
+
+    <!-- Backend API -->
+<script src="../js/api.js"></script>
+
+<!-- Audio System -->
+<script src="../js/audio.js"></script>
+
+<!-- Child Profile -->
+<script src="../js/profile.js"></script>
+
+<!-- Progress and Stars -->
+<script src="../js/progress.js"></script>
+
+<!-- Alphabet Learning -->
+<script src="../js/alphabet.js"></script>
+
+</body>
+</html>

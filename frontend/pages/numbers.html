@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Learn Numbers | Little Kids</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/animations.css">
+
+    <style>
+        .lesson-page {
+            max-width: 1200px;
+            margin: auto;
+            padding: 35px 20px 60px;
+            text-align: center;
+        }
+
+        .lesson-heading {
+            font-size: 38px;
+            color: #6c4ab6;
+            margin-bottom: 10px;
+        }
+
+        .lesson-description {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .home-button {
+            display: inline-block;
+            background: #6c4ab6;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+
+        .number-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .number-card {
+            min-height: 250px;
+            padding: 22px 15px;
+            border: 3px solid #f0dffb;
+            border-radius: 25px;
+            background: #fff8e8;
+            cursor: pointer;
+            font-family: inherit;
+            transition: transform 0.25s, box-shadow 0.25s;
+        }
+
+        .number-card:hover {
+            transform: translateY(-7px) scale(1.02);
+            box-shadow: 0 8px 20px #00000015;
+        }
+
+        .number-digit {
+            display: block;
+            font-size: 65px;
+            font-weight: bold;
+            color: #7546bd;
+        }
+
+        .number-word {
+            font-size: 25px;
+            font-weight: bold;
+            color: #333;
+            margin: 8px 0;
+        }
+
+        .number-objects {
+            min-height: 75px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 7px;
+            font-size: 32px;
+            margin: 12px 0;
+        }
+
+        .listen-text {
+            display: block;
+            color: #777;
+            font-size: 14px;
+        }
+
+        @media (max-width: 800px) {
+            .number-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 500px) {
+            .lesson-heading {
+                font-size: 29px;
+            }
+
+            .number-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .number-card {
+                min-height: 220px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="container header-content">
+            <a href="../index.html" class="logo">🌈 Little Kids</a>
+
+            <nav class="main-nav">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#learning">Learning</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="lesson-page">
+
+        <a href="../index.html" class="home-button">
+            ← Back to Home
+        </a>
+
+        <h1 class="lesson-heading">🔢 Let's Learn Numbers!</h1>
+
+        <p class="lesson-description">
+            Count the cute objects and learn numbers from 1 to 10.
+            Tap any card to listen!
+        </p>
+
+        <div class="number-grid" id="numberGrid">
+            <!-- Number cards will appear here through JavaScript -->
+        </div>
+
+    </main>
+
+   
+<script src="../js/api.js"></script>
+<script src="../js/audio.js"></script>
+<script src="../js/profile.js"></script>
+<script src="../js/progress.js"></script>
+<script src="../js/numbers.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fruit Market Adventure | Little Kids</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/fruit-market.css">
+</head>
+
+<body class="fruit-market-page">
+
+    <header class="fruit-header">
+
+        <a href="discovery.html" class="fruit-back">
+            ← Back to Discoveries
+        </a>
+
+        <h2>🍎 Fruit Market</h2>
+
+        <div class="fruit-stars">
+            ⭐ <span id="fruitStars">0</span>
+        </div>
+
+    </header>
+
+    <main class="fruit-container">
+
+        <section class="fruit-mission">
+
+            <div class="fruit-character">🐵</div>
+
+            <div>
+                <p class="fruit-label">YOUR MISSION</p>
+                <h1>Welcome to Fruit Market!</h1>
+                <p>Help Monkey collect 3 delicious fruits!</p>
+            </div>
+
+        </section>
+
+        <section class="fruit-game">
+
+            <div class="fruit-counter">
+                Fruits collected:
+                <strong id="fruitCount">0</strong> / 3
+            </div>
+
+            <div class="fruit-scene">
+
+                <div class="market-sign">
+                    🍓 FRESH FRUIT MARKET 🍉
+                </div>
+
+                <div class="market-awning">
+                    🟡 🟢 🟡 🟢 🟡 🟢 🟡
+                </div>
+
+                <div class="fruit-shelf"></div>
+
+                <button class="fruit-object" data-fruit="1"
+                    aria-label="Apple">🍎</button>
+
+                <button class="fruit-object" data-fruit="2"
+                    aria-label="Banana">🍌</button>
+
+                <button class="fruit-object" data-fruit="3"
+                    aria-label="Strawberry">🍓</button>
+
+                <button class="fruit-object" data-fruit="4"
+                    aria-label="Watermelon">🍉</button>
+
+                <button class="fruit-object" data-fruit="5"
+                    aria-label="Carrot">🥕</button>
+
+                <button class="fruit-object" data-fruit="6"
+                    aria-label="Grapes">🍇</button>
+
+                <div class="market-counter">
+                    🧺 🧺 🧺
+                </div>
+
+            </div>
+
+            <p id="fruitFeedback" class="fruit-feedback" aria-live="polite">
+                Find 3 fruits in the market!
+            </p>
+
+            <button id="fruitListen" class="fruit-listen">
+                🔊 Listen to Mission
+            </button>
+
+        </section>
+
+        <section id="fruitComplete" class="fruit-completion" hidden>
+
+            <div>🎉 🍎 🥳</div>
+
+            <h2>Fantastic Fruit Collector!</h2>
+
+            <p>You collected 3 delicious fruits. Well done!</p>
+
+            <button id="fruitPlayAgain">
+                Play Again ↻
+            </button>
+
+            <a href="discovery.html">
+                Explore More Worlds →
+            </a>
+
+        </section>
+
+    </main>
+
+    <script src="../js/fruit-market.js"></script>
+
+</body>
+</html>

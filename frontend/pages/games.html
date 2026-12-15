@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fun Games - Little Kids</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/animations.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        .games-page {
+            padding: 40px 5%;
+            min-height: 80vh;
+            text-align: center;
+        }
+
+        .games-heading {
+            color: #7545c8;
+            font-size: 2.7rem;
+            margin-bottom: 10px;
+        }
+
+        .games-description {
+            font-size: 1.15rem;
+            margin-bottom: 25px;
+        }
+
+        .games-home-button {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #ff9f43;
+            color: white;
+            text-decoration: none;
+            border-radius: 15px;
+            font-weight: bold;
+            margin: 15px;
+        }
+
+        .games-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            max-width: 1100px;
+            margin: 35px auto;
+        }
+
+        .game-card {
+            background: white;
+            padding: 25px 15px;
+            border: none;
+            border-radius: 22px;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+            cursor: pointer;
+            font-family: inherit;
+            transition: transform 0.2s;
+            width: 100%;
+        }
+
+        .game-card:hover {
+            transform: translateY(-7px);
+        }
+
+        .game-emoji {
+            display: block;
+            font-size: 4rem;
+            margin-bottom: 10px;
+        }
+
+        .game-card h3 {
+            color: #7545c8;
+            font-size: 1.4rem;
+        }
+
+        .game-card p {
+            font-size: 1rem;
+        }
+
+        .game-play-area {
+            max-width: 850px;
+            margin: 35px auto;
+            padding: 25px;
+            background: white;
+            border-radius: 25px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+        }
+
+        .game-play-area h2 {
+            color: #7545c8;
+            font-size: 2rem;
+        }
+
+        .game-play-area button {
+            border: none;
+            border-radius: 14px;
+            padding: 13px 22px;
+            margin: 8px;
+            background: #8054d9;
+            color: white;
+            font-size: 1.1rem;
+            font-family: inherit;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .game-play-area button:hover {
+            background: #6235b5;
+        }
+
+        .game-back-button {
+            background: #ff9f43 !important;
+        }
+
+        .game-feedback {
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin: 20px;
+        }
+
+        .game-options {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        @media(max-width: 850px) {
+            .games-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media(max-width: 600px) {
+            .games-heading {
+                font-size: 2rem;
+            }
+
+            .games-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .game-play-area {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <h2>🌈 Little Kids</h2>
+        </div>
+
+        <nav>
+            <a href="../index.html">Home</a>
+        </nav>
+    </header>
+
+    <main class="games-page">
+
+        <h1 class="games-heading">🎮 Let's Play Games!</h1>
+
+        <p class="games-description">
+            Play fun games and become a Little Champion!
+        </p>
+
+        <a href="../index.html" class="games-home-button">
+            🏠 Back to Home
+        </a>
+
+        <section id="gamePlayArea"
+                 class="game-play-area"
+                 hidden>
+        </section>
+
+        <div id="gamesGrid" class="games-grid"></div>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Little Kids. Learn, Play and Grow! 💜</p>
+    </footer>
+
+    <script src="../js/api.js"></script>
+<script src="../js/profile.js"></script>
+<script src="../js/progress.js"></script>
+<script src="../js/games.js"></script>
+
+</body>
+</html>

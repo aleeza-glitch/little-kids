@@ -1,0 +1,226 @@
+
+/* =====================================
+   LITTLE KIDS - FRUITS LEARNING CSS
+===================================== */
+
+/* Main Fruits Section */
+
+#fruitsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 25px;
+    padding: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Learning Controls */
+
+.learning-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 25px auto;
+    padding: 15px;
+}
+
+.learning-controls button {
+    border: none;
+    padding: 13px 24px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: white;
+}
+
+#playAllFruits {
+    background: #28a745;
+}
+
+#playAllFruits:hover {
+    background: #218838;
+    transform: translateY(-3px);
+}
+
+#stopAllFruits {
+    background: #ff5252;
+}
+
+#stopAllFruits:hover {
+    background: #e53935;
+    transform: translateY(-3px);
+}
+
+/* Repeat Label */
+
+.learning-controls label {
+    font-size: 16px;
+    font-weight: bold;
+    color: #444;
+}
+
+/* Repeat Dropdown */
+
+#fruitRepeatCount {
+    padding: 11px 18px;
+    border: 2px solid #ffb703;
+    border-radius: 20px;
+    background: white;
+    font-size: 15px;
+    cursor: pointer;
+    outline: none;
+}
+
+/* Fruit Cards */
+
+.fruit-card {
+    background: white;
+    border: 3px solid #ffe0a3;
+    border-radius: 25px;
+    padding: 25px 15px;
+    min-height: 190px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.fruit-card:hover {
+    transform: translateY(-8px);
+    border-color: #ffb703;
+    box-shadow: 0 10px 22px rgba(0,0,0,0.12);
+}
+
+/* Fruit Emoji */
+
+.fruit-emoji {
+    font-size: 65px;
+    line-height: 1.3;
+    transition: transform 0.3s ease;
+}
+
+.fruit-card:hover .fruit-emoji {
+    transform: scale(1.2) rotate(8deg);
+}
+
+/* Fruit Name */
+
+.fruit-name {
+    font-size: 21px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Listen Text */
+
+.listen-text {
+    font-size: 13px;
+    color: #777;
+}
+
+/* Active Fruit */
+
+.fruit-card.active-fruit {
+    border: 4px solid #ffb703;
+    background: #fff8df;
+    transform: scale(1.07);
+    box-shadow: 0 8px 25px rgba(255,183,3,0.3);
+}
+
+.fruit-card.active-fruit .fruit-emoji {
+    animation: fruitBounce 0.6s ease infinite alternate;
+}
+
+.fruit-card.active-fruit .fruit-name {
+    color: #e69500;
+}
+
+/* Fruit Bounce Animation */
+
+@keyframes fruitBounce {
+    from {
+        transform: translateY(0) scale(1);
+    }
+
+    to {
+        transform: translateY(-12px) scale(1.15);
+    }
+}
+
+/* Button Click Effect */
+
+.learning-controls button:active {
+    transform: scale(0.95);
+}
+
+/* Keyboard Focus */
+
+.fruit-card:focus-visible,
+.learning-controls button:focus-visible,
+#fruitRepeatCount:focus-visible {
+    outline: 3px solid #2196f3;
+    outline-offset: 4px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    #fruitsGrid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .fruit-card {
+        min-height: 160px;
+        padding: 18px 10px;
+    }
+
+    .fruit-emoji {
+        font-size: 55px;
+    }
+
+    .fruit-name {
+        font-size: 18px;
+    }
+
+    .learning-controls {
+        gap: 10px;
+    }
+
+    .learning-controls button {
+        padding: 11px 18px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    #fruitsGrid {
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .fruit-emoji {
+        font-size: 45px;
+    }
+
+    .fruit-name {
+        font-size: 16px;
+    }
+
+    .fruit-card {
+        min-height: 140px;
+    }
+}

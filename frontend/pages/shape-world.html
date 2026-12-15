@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shape World | Little Kids</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/shape-world.css">
+</head>
+
+<body class="shape-world-page">
+
+    <header class="shape-header">
+
+        <a href="discovery.html" class="shape-back">
+            ← Back to Discoveries
+        </a>
+
+        <h1>🔺 Shape World</h1>
+
+        <div class="shape-star-counter">
+            ⭐ <span id="shapeStars">0</span>
+        </div>
+
+    </header>
+
+    <main class="shape-container">
+
+        <section class="shape-mission">
+
+            <div class="shape-character">🤖</div>
+
+            <div>
+                <h2>Welcome to Shape World!</h2>
+
+                <p>
+                    Help Robot find 3 beautiful circles.
+                    Tap on the circles you see!
+                </p>
+
+                <h3>
+                    Circles found:
+                    <span id="shapeCount">0</span>/3
+                </h3>
+            </div>
+
+        </section>
+
+        <section class="shape-scene">
+
+            <div class="shape-sun">☀️</div>
+
+            <div class="shape-world-title">
+                ✨ Welcome to Shape World ✨
+            </div>
+
+            <!-- Correct circles -->
+
+            <button class="shape-object circle-one"
+                    data-shape="circle"
+                    aria-label="Circle">
+                🔴
+            </button>
+
+            <button class="shape-object circle-two"
+                    data-shape="circle"
+                    aria-label="Circle">
+                🟡
+            </button>
+
+            <button class="shape-object circle-three"
+                    data-shape="circle"
+                    aria-label="Circle">
+                🔵
+            </button>
+
+            <!-- Other shapes -->
+
+            <button class="shape-object triangle-one"
+                    data-shape="triangle"
+                    aria-label="Triangle">
+                🔺
+            </button>
+
+            <button class="shape-object square-one"
+                    data-shape="square"
+                    aria-label="Square">
+                🟩
+            </button>
+
+            <button class="shape-object diamond-one"
+                    data-shape="diamond"
+                    aria-label="Diamond">
+                🔶
+            </button>
+
+            <div class="shape-ground">
+                ⭐ 🔷 ⭐ 🔶 ⭐
+            </div>
+
+        </section>
+
+        <section class="shape-controls">
+
+            <p id="shapeFeedback">
+                Find 3 circles in Shape World! 🔴
+            </p>
+
+            <button id="shapeListen" class="shape-listen">
+                🔊 Listen to Mission
+            </button>
+
+        </section>
+
+        <section id="shapeComplete" class="shape-complete" hidden>
+
+            <div class="shape-celebration">
+                🎉 🔴 🟡 🔵 🎉
+            </div>
+
+            <h2>Fantastic Shape Explorer!</h2>
+
+            <p>
+                You found all 3 circles!
+                You are a shape superstar!
+            </p>
+
+            <h3>⭐ You earned a star!</h3>
+
+            <button id="shapePlayAgain">
+                Play Again 🔄
+            </button>
+
+            <a href="discovery.html" class="shape-discovery-link">
+                Explore More Discoveries 🌍
+            </a>
+
+        </section>
+
+    </main>
+
+    <script src="../js/shape-world.js"></script>
+
+</body>
+</html>

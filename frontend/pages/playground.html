@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Color Hunt | Little Kids</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/playground.css">
+</head>
+
+<body class="playground-page">
+
+    <header class="playground-header">
+        <a href="discovery.html" class="back-button">
+            ← Back to Discovery
+        </a>
+
+        <div class="game-logo">🌈 Little Kids</div>
+
+        <div class="game-stars">
+            ⭐ <span id="gameStars">0</span>
+        </div>
+    </header>
+
+
+    <main class="playground-container">
+
+        <!-- MISSION -->
+        <section class="mission-panel">
+
+            <div class="mission-title">
+                <span class="mission-icon">🔎</span>
+
+                <div>
+                    <h1>Color Hunt!</h1>
+                    <p>Let's explore the playground!</p>
+                </div>
+            </div>
+
+            <div class="mission-instruction">
+                <h2>🔴 Find 2 RED objects!</h2>
+
+                <p>
+                    Look carefully! Tap the two red objects
+                    hidden in the playground.
+                </p>
+
+                <div class="target-counter">
+                    <span>🔴</span>
+                    <span>🔴</span>
+
+                    <strong id="foundCount">0 / 2 Found</strong>
+                </div>
+            </div>
+
+            <button id="listenMission" class="listen-button">
+                🔊 Listen to Mission
+            </button>
+
+        </section>
+
+
+        <!-- GAME SCENE -->
+        <section class="playground-scene">
+
+            <div class="scene-heading">
+                <span>🌳</span>
+                <h2>Colorful Playground</h2>
+                <span>☀️</span>
+            </div>
+
+            <div class="scene-sky">
+
+                <div class="scene-sun">☀️</div>
+                <div class="scene-cloud cloud-one">☁️</div>
+                <div class="scene-cloud cloud-two">☁️</div>
+
+                <div class="scene-tree tree-one">🌳</div>
+                <div class="scene-tree tree-two">🌴</div>
+
+                <div class="scene-flower flower-one">🌼</div>
+                <div class="scene-flower flower-two">🌻</div>
+
+                <div class="scene-objects">
+
+                    <!-- Correct object 1 -->
+                    <button class="play-object correct-object"
+                            data-correct="true"
+                            aria-label="Apple">
+                        🍎
+                    </button>
+
+                    <!-- Incorrect object -->
+                    <button class="play-object"
+                            data-correct="false"
+                            aria-label="Blue ball">
+                        🔵
+                    </button>
+
+                    <!-- Correct object 2 -->
+                    <button class="play-object correct-object"
+                            data-correct="true"
+                            aria-label="Red ball">
+                        🔴
+                    </button>
+
+                    <!-- Incorrect object -->
+                    <button class="play-object"
+                            data-correct="false"
+                            aria-label="Butterfly">
+                        🦋
+                    </button>
+
+                    <!-- Incorrect object -->
+                    <button class="play-object"
+                            data-correct="false"
+                            aria-label="Yellow duck">
+                        🦆
+                    </button>
+
+                    <!-- Incorrect object -->
+                    <button class="play-object"
+                            data-correct="false"
+                            aria-label="Green frog">
+                        🐸
+                    </button>
+
+                    <!-- Incorrect object -->
+                    <button class="play-object"
+                            data-correct="false"
+                            aria-label="Orange">
+                        🍊
+                    </button>
+
+                    <!-- Incorrect object -->
+                    <button class="play-object"
+                            data-correct="false"
+                            aria-label="Purple flower">
+                        🌸
+                    </button>
+
+                </div>
+
+                <div class="scene-ground"></div>
+
+                <div class="scene-slide">🛝</div>
+                <div class="scene-bench">🪑</div>
+                <div class="scene-kite">🪁</div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FEEDBACK -->
+        <section class="game-feedback">
+
+            <div id="feedbackMessage" aria-live="polite">
+                👀 Look around and find the red objects!
+            </div>
+
+            <div class="game-progress">
+                <div class="progress-track">
+                    <div id="progressFill"></div>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- COMPLETION -->
+        <section id="completionPanel" class="completion-panel hidden">
+
+            <div class="celebration-icon">🎉</div>
+
+            <h2>Amazing Explorer!</h2>
+
+            <p>You found both red objects!</p>
+
+            <div class="earned-stars">⭐ 🌟 ⭐</div>
+
+            <h3>You earned 1 Star!</h3>
+
+            <button id="playAgainBtn" class="play-again-button">
+                🔄 Play Again
+            </button>
+
+            <a href="discovery.html" class="back-discovery-button">
+                Explore More Missions 🌍
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <script src="../js/playground.js"></script>
+
+</body>
+</html>

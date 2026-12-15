@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Learn Shapes | Little Kids</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/animations.css">
+
+    <style>
+        .lesson-page {
+            max-width: 1200px;
+            margin: auto;
+            padding: 35px 20px 60px;
+            text-align: center;
+        }
+
+        .lesson-heading {
+            font-size: 38px;
+            color: #6c4ab6;
+            margin-bottom: 10px;
+        }
+
+        .lesson-description {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .home-button {
+            display: inline-block;
+            background: #6c4ab6;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+
+        .shapes-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .shape-card {
+            min-height: 260px;
+            padding: 25px 15px;
+            border: 3px solid #eee5fa;
+            border-radius: 25px;
+            background: #fff9ed;
+            cursor: pointer;
+            font-family: inherit;
+            transition: transform 0.25s, box-shadow 0.25s;
+        }
+
+        .shape-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 8px 20px #00000018;
+        }
+
+        .shape-visual {
+            height: 125px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .shape-visual svg {
+            width: 115px;
+            height: 115px;
+        }
+
+        .shape-name {
+            font-size: 25px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .listen-text {
+            display: block;
+            margin-top: 8px;
+            font-size: 14px;
+            color: #777;
+        }
+
+        @media (max-width: 750px) {
+            .shapes-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 500px) {
+            .shapes-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .lesson-heading {
+                font-size: 29px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="container header-content">
+            <a href="../index.html" class="logo">🌈 Little Kids</a>
+
+            <nav class="main-nav">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#learning">Learning</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="lesson-page">
+
+        <a href="../index.html" class="home-button">
+            ← Back to Home
+        </a>
+
+        <h1 class="lesson-heading">🔷 Let's Learn Shapes!</h1>
+
+        <p class="lesson-description">
+            Explore different shapes. Tap any shape to hear its name!
+        </p>
+
+        <div class="shapes-grid" id="shapesGrid">
+            <!-- Shapes will appear here using JavaScript -->
+        </div>
+
+    </main>
+
+   <script src="../js/api.js"></script>
+<script src="../js/audio.js"></script>
+<script src="../js/profile.js"></script>
+<script src="../js/progress.js"></script>
+<script src="../js/shapes.js"></script>
+</body>
+</html>

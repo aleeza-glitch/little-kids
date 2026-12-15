@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Butterfly Garden | Little Kids</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/butterfly-garden.css">
+</head>
+
+<body class="butterfly-page">
+
+    <header class="butterfly-header">
+        <a href="discovery.html" class="back-button">← Back to Discoveries</a>
+        <h1>🦋 Butterfly Garden</h1>
+        <div class="star-counter">⭐ <span id="butterflyStars">0</span></div>
+    </header>
+
+    <main class="butterfly-container">
+
+        <section class="butterfly-mission">
+            <div class="mission-character">🐝</div>
+
+            <div>
+                <h2>Welcome to Butterfly Garden!</h2>
+                <p>Help Bee find 3 beautiful butterflies in the garden.</p>
+                <h3>Butterflies found: <span id="butterflyCount">0</span>/3</h3>
+            </div>
+        </section>
+
+        <section class="garden-scene">
+
+            <div class="garden-sun">☀️</div>
+            <div class="garden-cloud cloud-one">☁️</div>
+            <div class="garden-cloud cloud-two">☁️</div>
+
+            <div class="garden-title">🌼 Beautiful Butterfly Garden 🌼</div>
+
+            <button class="garden-object butterfly-one" data-butterfly="1" aria-label="Purple butterfly">🦋</button>
+            <button class="garden-object butterfly-two" data-butterfly="2" aria-label="Blue butterfly">🦋</button>
+            <button class="garden-object butterfly-three" data-butterfly="3" aria-label="Pink butterfly">🦋</button>
+            <button class="garden-object butterfly-four" data-butterfly="4" aria-label="Orange butterfly">🦋</button>
+            <button class="garden-object butterfly-five" data-butterfly="5" aria-label="Green butterfly">🦋</button>
+
+            <div class="garden-flower flower-one">🌷</div>
+            <div class="garden-flower flower-two">🌻</div>
+            <div class="garden-flower flower-three">🌸</div>
+            <div class="garden-flower flower-four">🌺</div>
+
+            <div class="garden-grass">🌿 🌱 🌿 🌱 🌿 🌱 🌿</div>
+
+            <button class="garden-object bee-object" data-butterfly="6" aria-label="Bee">🐝</button>
+
+        </section>
+
+        <section class="butterfly-controls">
+            <p id="butterflyFeedback">Find 3 butterflies in the garden! 🦋</p>
+            <button id="butterflyListen" class="listen-button">🔊 Listen to Mission</button>
+        </section>
+
+        <section id="butterflyComplete" class="butterfly-complete" hidden>
+            <div class="complete-character">🦋🌸🐝</div>
+            <h2>Wonderful Explorer!</h2>
+            <p>You found 3 beautiful butterflies!</p>
+            <h3>⭐ You are amazing!</h3>
+
+            <button id="butterflyPlayAgain">Play Again 🔄</button>
+            <a href="discovery.html" class="discovery-link">Explore More Discoveries 🌍</a>
+        </section>
+
+    </main>
+
+    <script src="../js/butterfly-garden.js"></script>
+</body>
+</html>

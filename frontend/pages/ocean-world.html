@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ocean Explorer | Little Kids</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/ocean-world.css">
+</head>
+
+<body class="ocean-page">
+
+    <header class="ocean-header">
+        <a href="discovery.html" class="ocean-back">
+            ← Back to Discoveries
+        </a>
+
+        <h2>🌊 Ocean Explorer</h2>
+
+        <div class="ocean-stars">
+            ⭐ <span id="oceanStars">0</span>
+        </div>
+    </header>
+
+    <main class="ocean-container">
+
+        <section class="ocean-mission">
+            <div class="ocean-character">🐬</div>
+
+            <div>
+                <p class="ocean-label">YOUR MISSION</p>
+                <h1>Explore the Ocean!</h1>
+                <p>Find 3 sea animals hiding in the ocean. Tap on them!</p>
+            </div>
+        </section>
+
+        <section class="ocean-game">
+
+            <div class="ocean-counter">
+                Sea animals found:
+                <strong id="oceanCount">0</strong> / 3
+            </div>
+
+            <div class="ocean-scene">
+
+                <div class="ocean-sun">☀️</div>
+                <div class="ocean-bubbles">🫧</div>
+                <div class="ocean-coral coral-one">🪸</div>
+                <div class="ocean-coral coral-two">🌿</div>
+
+                <button class="ocean-object" data-animal="1"
+                    aria-label="Fish">🐠</button>
+
+                <button class="ocean-object" data-animal="2"
+                    aria-label="Dolphin">🐬</button>
+
+                <button class="ocean-object" data-animal="3"
+                    aria-label="Turtle">🐢</button>
+
+                <button class="ocean-object" data-animal="4"
+                    aria-label="Crab">🦀</button>
+
+                <button class="ocean-object" data-animal="5"
+                    aria-label="Octopus">🐙</button>
+
+                <button class="ocean-object" data-animal="6"
+                    aria-label="Shell">🐚</button>
+
+                <div class="ocean-ground">🪨 🪸 🪨</div>
+
+            </div>
+
+            <p id="oceanFeedback" class="ocean-feedback" aria-live="polite">
+                Find 3 sea animals! Good luck!
+            </p>
+
+            <button id="oceanListen" class="ocean-listen">
+                🔊 Listen to Mission
+            </button>
+
+        </section>
+
+        <section id="oceanComplete" class="ocean-completion" hidden>
+
+            <div>🎉 🐬 ⭐</div>
+
+            <h2>Wonderful Ocean Explorer!</h2>
+
+            <p>You found all 3 sea animals. Amazing work!</p>
+
+            <button id="oceanPlayAgain">
+                Play Again ↻
+            </button>
+
+            <a href="discovery.html">
+                Explore More Worlds →
+            </a>
+
+        </section>
+
+    </main>
+
+    <script src="../js/ocean-world.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,242 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Good Manners - Little Kids</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/manners.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        .manners-page {
+            padding: 40px 5%;
+            min-height: 80vh;
+            text-align: center;
+        }
+
+        .manners-heading {
+            color: #7545c8;
+            font-size: 2.7rem;
+        }
+
+        .manners-description {
+            font-size: 1.15rem;
+            margin: 10px auto 25px;
+        }
+
+        .manners-home-button {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #ff9f43;
+            color: white;
+            text-decoration: none;
+            border-radius: 15px;
+            font-weight: bold;
+            margin: 15px;
+        }
+
+        .manners-intro {
+            max-width: 850px;
+            margin: 20px auto;
+            padding: 25px;
+            border-radius: 25px;
+            background: #fff2c9;
+        }
+
+        .manners-intro h2 {
+            color: #7545c8;
+        }
+
+        .manners-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            max-width: 1100px;
+            margin: 35px auto;
+        }
+
+        .manner-card {
+            background: white;
+            border: none;
+            border-radius: 22px;
+            padding: 25px 15px;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+            cursor: pointer;
+            font-family: inherit;
+            transition: transform 0.2s;
+        }
+
+        .manner-card:hover {
+            transform: translateY(-7px);
+        }
+
+        .manner-emoji {
+            display: block;
+            font-size: 4rem;
+            margin-bottom: 10px;
+        }
+
+        .manner-card h3 {
+            color: #7545c8;
+            font-size: 1.3rem;
+        }
+
+        .manner-play-area {
+            max-width: 850px;
+            margin: 35px auto;
+            padding: 25px;
+            background: white;
+            border-radius: 25px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+        }
+
+        .manner-play-area h2 {
+            color: #7545c8;
+            font-size: 2rem;
+        }
+
+        .story-scene {
+            background: #f5efff;
+            border-radius: 22px;
+            padding: 25px;
+            margin: 20px 0;
+        }
+
+        .story-characters {
+            font-size: 75px;
+            margin: 15px 0;
+        }
+
+        .story-text {
+            font-size: 1.2rem;
+            line-height: 1.7;
+        }
+
+        .manner-play-area button {
+            border: none;
+            border-radius: 14px;
+            padding: 12px 22px;
+            margin: 8px;
+            background: #8054d9;
+            color: white;
+            font-size: 1.05rem;
+            font-family: inherit;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .manner-play-area button:hover {
+            background: #6235b5;
+        }
+
+        .manner-back-button {
+            background: #ff9f43 !important;
+        }
+
+        .manner-feedback {
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin: 20px;
+        }
+
+        .manner-options {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        @media(max-width: 850px) {
+            .manners-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media(max-width: 600px) {
+            .manners-heading {
+                font-size: 2rem;
+            }
+
+            .manners-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .manner-play-area {
+                padding: 15px;
+            }
+
+            .story-characters {
+                font-size: 55px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <h2>🌈 Little Kids</h2>
+        </div>
+
+        <nav>
+            <a href="../index.html">Home</a>
+        </nav>
+    </header>
+
+    <main class="manners-page">
+
+        <h1 class="manners-heading">
+            💖 Good Manners World
+        </h1>
+
+        <p class="manners-description">
+            Learn to be kind, polite and helpful!
+        </p>
+
+        <a href="../index.html" class="manners-home-button">
+            🏠 Back to Home
+        </a>
+
+        <section class="manners-intro">
+            <h2>🌟 Welcome, Little Star!</h2>
+            <p>
+                Let's learn good manners through fun stories,
+                friendly characters and exciting questions.
+            </p>
+            <p>
+                Be kind. Be helpful. Make everyone smile! 😊
+            </p>
+        </section>
+
+        <!-- Story and Quiz Play Area -->
+        <section
+            id="mannerPlayArea"
+            class="manner-play-area"
+            hidden>
+        </section>
+
+        <!-- Good Manners Story Cards -->
+        <div id="mannersGrid" class="manners-grid"></div>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Little Kids. Learn, Play and Grow! 💜</p>
+    </footer>
+
+    <script src="../js/api.js"></script>
+<script src="../js/audio.js"></script>
+<script src="../js/profile.js"></script>
+<script src="../js/progress.js"></script>
+<script src="../js/manners.js"></script>
+
+</body>
+</html>

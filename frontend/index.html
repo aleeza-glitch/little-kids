@@ -1,0 +1,454 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Little Kids | Fun Learning for Little Explorers</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+
+    <style>
+        .home-container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 25px 20px;
+        }
+
+        .home-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            padding: 18px 5%;
+            background: white;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+        }
+
+        .home-logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #5941a9;
+        }
+
+        .home-nav {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .home-nav a {
+            text-decoration: none;
+            color: #5941a9;
+            font-weight: bold;
+            padding: 10px 16px;
+            border-radius: 25px;
+        }
+
+        .home-nav a:hover {
+            background: #f0eaff;
+        }
+
+        .welcome-hero {
+            margin: 30px 0;
+            padding: 55px 25px;
+            text-align: center;
+            border-radius: 28px;
+            background: linear-gradient(135deg, #e8ddff, #fff0d5, #dff8ed);
+        }
+
+        .welcome-hero h1 {
+            font-size: 2.7rem;
+            color: #5941a9;
+            margin-bottom: 15px;
+        }
+
+        .welcome-hero p {
+            font-size: 1.1rem;
+            color: #555;
+            max-width: 650px;
+            margin: auto;
+            line-height: 1.7;
+        }
+
+        .hero-button {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 14px 28px;
+            background: #5941a9;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+        }
+
+        .learning-heading {
+            text-align: center;
+            margin: 45px 0 25px;
+        }
+
+        .learning-heading h2 {
+            color: #5941a9;
+            font-size: 2rem;
+        }
+
+        .learning-heading p {
+            color: #777;
+            margin-top: 10px;
+        }
+
+        .learning-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .learning-card {
+            background: white;
+            border-radius: 22px;
+            padding: 28px 18px;
+            text-align: center;
+            text-decoration: none;
+            color: #444;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+            transition: transform 0.25s, box-shadow 0.25s;
+            border: 2px solid #f3efff;
+        }
+
+        .learning-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.13);
+        }
+
+        .learning-emoji {
+            font-size: 4.5rem;
+            line-height: 1.3;
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        .learning-card h3 {
+            color: #5941a9;
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+
+        .learning-card p {
+            color: #777;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        .discovery-card {
+            grid-column: span 3;
+            background: linear-gradient(135deg, #e4f9e9, #e5eaff);
+            border: 2px solid #b9e9c5;
+        }
+
+        .discovery-card .learning-emoji {
+            font-size: 5rem;
+        }
+
+        .child-progress {
+            margin-top: 45px;
+            padding: 30px 20px;
+            background: #fff4d9;
+            border-radius: 22px;
+            text-align: center;
+        }
+
+        .child-progress h2 {
+            color: #5941a9;
+            margin-bottom: 20px;
+        }
+
+        .progress-stats {
+            display: flex;
+            justify-content: center;
+            gap: 35px;
+            flex-wrap: wrap;
+        }
+
+        .progress-stat {
+            min-width: 110px;
+        }
+
+        .progress-stat span {
+            display: block;
+            font-size: 2rem;
+            margin-bottom: 8px;
+        }
+
+        .progress-stat strong {
+            color: #5941a9;
+            font-size: 1.5rem;
+        }
+
+        .parent-link {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 23px;
+            border-radius: 25px;
+            background: #5941a9;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .home-footer {
+            margin-top: 45px;
+            padding: 25px;
+            background: #5941a9;
+            color: white;
+            text-align: center;
+        }
+
+        @media (max-width: 800px) {
+            .learning-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .discovery-card {
+                grid-column: span 2;
+            }
+
+            .welcome-hero h1 {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 520px) {
+            .learning-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .discovery-card {
+                grid-column: span 1;
+            }
+
+            .learning-emoji {
+                font-size: 4rem;
+            }
+
+            .home-header {
+                justify-content: center;
+            }
+
+            .home-nav {
+                justify-content: center;
+            }
+
+            .welcome-hero {
+                padding: 40px 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="home-header">
+
+        <div class="home-logo">🌈 Little Kids</div>
+
+        <nav class="home-nav">
+            <a href="#home">Home</a>
+            <a href="#learning">Learning</a>
+            <a href="pages/activities.html">Activities</a>
+            <a href="pages/auth.html">Parents</a>
+        </nav>
+
+    </header>
+
+    <!-- HERO SECTION -->
+    <main class="home-container" id="home">
+
+        <section class="welcome-hero">
+
+            <h1>Welcome to Little Kids! 🌟</h1>
+
+            <p>
+                A magical learning world where little explorers
+                learn alphabets, numbers, colors, shapes, animals
+                and good manners through fun activities and games.
+            </p>
+
+            <a href="#learning" class="hero-button">
+                Start Learning 🚀
+            </a>
+
+        </section>
+
+        <!-- LEARNING CATEGORIES -->
+        <section id="learning">
+
+            <div class="learning-heading">
+                <h2>Explore Your Learning World 🎨</h2>
+                <p>Choose your favorite activity and start exploring!</p>
+            </div>
+
+            <div class="learning-grid">
+
+                <a href="pages/alphabet.html" class="learning-card">
+                    <span class="learning-emoji">🔤</span>
+                    <h3>Alphabets</h3>
+                    <p>Learn A to Z with fun and sounds.</p>
+                </a>
+
+                <a href="pages/numbers.html" class="learning-card">
+                    <span class="learning-emoji">🔢</span>
+                    <h3>Numbers</h3>
+                    <p>Count numbers with colorful objects.</p>
+                </a>
+
+                <a href="pages/colors.html" class="learning-card">
+                    <span class="learning-emoji">🎨</span>
+                    <h3>Colors</h3>
+                    <p>Discover beautiful colors around you.</p>
+                </a>
+
+                <a href="pages/shapes.html" class="learning-card">
+                    <span class="learning-emoji">🔺</span>
+                    <h3>Shapes</h3>
+                    <p>Explore different shapes and patterns.</p>
+                </a>
+
+                <a href="pages/animals.html" class="learning-card">
+                    <span class="learning-emoji">🦁</span>
+                    <h3>Animals</h3>
+                    <p>Meet amazing animals and learn their names.</p>
+                </a>
+
+                <a href="pages/fruits.html" class="learning-card">
+                    <span class="learning-emoji">🍎</span>
+                    <h3>Fruits</h3>
+                    <p>Discover tasty and healthy fruits.</p>
+                </a>
+
+                <a href="pages/manners.html" class="learning-card">
+                    <span class="learning-emoji">🤝</span>
+                    <h3>Good Manners</h3>
+                    <p>Learn kindness and good habits.</p>
+                </a>
+
+                <a href="pages/activities.html" class="learning-card">
+                    <span class="learning-emoji">🎯</span>
+                    <h3>Fun Activities</h3>
+                    <p>Enjoy exciting learning activities.</p>
+                </a>
+
+                <a href="pages/games.html" class="learning-card">
+                    <span class="learning-emoji">🎮</span>
+                    <h3>Learning Games</h3>
+                    <p>Play games and test what you have learned.</p>
+                </a>
+
+                <!-- DISCOVERY WORLD -->
+                <a href="pages/discovery.html"
+                   class="learning-card discovery-card">
+
+                    <span class="learning-emoji">🌍</span>
+
+                    <h3>Discovery World</h3>
+
+                    <p>
+                        Complete real-life missions, discover the world,
+                        earn stars and grow your magical garden!
+                    </p>
+
+                    <strong>Explore Now 🚀</strong>
+
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- CHILD PROGRESS -->
+        <section class="child-progress">
+
+            <h2>🏆 Your Learning Progress</h2>
+
+            <div class="progress-stats">
+
+                <div class="progress-stat">
+                    <span>⭐</span>
+                    <strong id="dashboardStars">0</strong>
+                    <p>Stars Earned</p>
+                </div>
+
+                <div class="progress-stat">
+                    <span>📚</span>
+                    <strong id="dashboardLessons">0</strong>
+                    <p>Lessons Completed</p>
+                </div>
+
+                <div class="progress-stat">
+                    <span>🏅</span>
+                    <strong id="dashboardAchievements">0</strong>
+                    <p>Achievements</p>
+                </div>
+
+            </div>
+
+            <p id="achievementMessage">
+                Start learning to collect your stars! 🌟
+            </p>
+
+            <a href="pages/parent.html" class="parent-link">
+                Parent Dashboard 👨‍👩‍👧
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="home-footer">
+
+        <p>🌈 Little Kids - Learn, Play and Grow!</p>
+        <p>Made with ❤️ for little explorers.</p>
+
+    </footer>
+
+    <!-- BACKEND API CONNECTION -->
+    <script src="js/api.js"></script>
+
+    <!-- EXISTING JAVASCRIPT -->
+    <script src="js/progress.js"></script>
+    <script src="js/main.js"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+
+            if (typeof window.getTotalStars === "function") {
+
+                document.getElementById("dashboardStars").textContent =
+                    window.getTotalStars();
+
+            }
+
+            if (typeof window.getCompletedLessons === "function") {
+
+                const lessons = window.getCompletedLessons();
+
+                document.getElementById("dashboardLessons").textContent =
+                    lessons.length;
+
+                document.getElementById("dashboardAchievements").textContent =
+                    Math.floor(
+                        (window.getTotalStars ? window.getTotalStars() : 0) / 5
+                    );
+
+            }
+
+        });
+    </script>
+
+</body>
+</html>

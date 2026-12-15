@@ -1,0 +1,341 @@
+
+/* =================================
+   LITTLE KIDS - DISCOVERY WORLD
+================================= */
+
+.discovery-home {
+    min-height: 100vh;
+    background: linear-gradient(180deg, #eaf8ff 0%, #fff8e9 100%);
+    font-family: 'Poppins', 'Arial', sans-serif;
+    color: #34445b;
+}
+
+/* HEADER */
+
+.discovery-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 5%;
+    background: #ffffff;
+    box-shadow: 0 3px 15px rgba(50, 80, 120, 0.08);
+}
+
+.discovery-back {
+    text-decoration: none;
+    color: #53657b;
+    font-weight: 700;
+    background: #f0f5ff;
+    padding: 10px 18px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.discovery-back:hover {
+    background: #dceaff;
+    transform: translateY(-2px);
+}
+
+.discovery-logo {
+    font-size: 25px;
+    font-weight: 900;
+    color: #6754d9;
+}
+
+.discovery-star {
+    background: #fff3c4;
+    color: #9b7100;
+    padding: 10px 17px;
+    border-radius: 25px;
+    font-weight: 800;
+}
+
+/* MAIN SECTION */
+
+.discovery-main {
+    width: 92%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+/* WELCOME BANNER */
+
+.discovery-welcome {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: linear-gradient(120deg, #8d83f6, #65c5ec);
+    border-radius: 28px;
+    padding: 35px 45px;
+    color: white;
+    overflow: hidden;
+    box-shadow: 0 12px 25px rgba(100, 120, 220, 0.18);
+}
+
+.welcome-text {
+    max-width: 650px;
+}
+
+.welcome-label {
+    display: inline-block;
+    background: rgba(255,255,255,0.22);
+    padding: 7px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.welcome-text h1 {
+    font-size: clamp(28px, 4vw, 42px);
+    margin: 15px 0 10px;
+    line-height: 1.2;
+}
+
+.welcome-text p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.welcome-character {
+    font-size: clamp(85px, 13vw, 150px);
+    animation: discoveryFloat 3s ease-in-out infinite;
+    flex-shrink: 0;
+}
+
+@keyframes discoveryFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-13px);
+    }
+}
+
+/* WORLD HEADING */
+
+.world-heading {
+    text-align: center;
+    margin: 42px 0 25px;
+}
+
+.world-heading h2 {
+    color: #4d4b9e;
+    font-size: clamp(25px, 4vw, 34px);
+    margin-bottom: 8px;
+}
+
+.world-heading p {
+    color: #778397;
+    font-size: 15px;
+    margin: 0;
+}
+
+/* WORLD CARDS */
+
+.world-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.world-card {
+    background: white;
+    border-radius: 24px;
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    box-shadow: 0 7px 20px rgba(50, 70, 110, 0.09);
+    transition: transform 0.25s, box-shadow 0.25s;
+    border: 2px solid transparent;
+}
+
+.world-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 14px 28px rgba(50, 70, 110, 0.15);
+    border-color: #d8d2ff;
+}
+
+.world-image {
+    min-height: 165px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 82px;
+    position: relative;
+}
+
+.playground-card .world-image {
+    background: linear-gradient(135deg, #c8f5d3, #a7e8ff);
+}
+
+.toy-card .world-image {
+    background: linear-gradient(135deg, #ffe0bd, #ffd1e5);
+}
+
+.ocean-card .world-image {
+    background: linear-gradient(135deg, #9ceaff, #8baeff);
+}
+
+.fruit-card .world-image {
+    background: linear-gradient(135deg, #fff0a9, #ffc7a8);
+}
+
+.garden-card .world-image {
+    background: linear-gradient(135deg, #c9f4bd, #b3eddf);
+}
+
+.shape-card .world-image {
+    background: linear-gradient(135deg, #e4c9ff, #c5d8ff);
+}
+
+.world-info {
+    padding: 19px;
+}
+
+.world-info h3 {
+    font-size: 19px;
+    color: #414d70;
+    margin: 0 0 8px;
+}
+
+.world-info p {
+    color: #8490a2;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0 0 15px;
+}
+
+.world-info span {
+    display: inline-block;
+    background: #f0edff;
+    color: #6855c9;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+/* PROGRESS SECTION */
+
+.discovery-progress {
+    background: white;
+    padding: 25px;
+    margin-top: 35px;
+    border-radius: 23px;
+    box-shadow: 0 7px 20px rgba(50, 70, 110, 0.07);
+}
+
+.discovery-progress h2 {
+    margin: 0 0 20px;
+    color: #4d4b9e;
+    font-size: 23px;
+}
+
+.world-progress-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.world-progress-stats > div {
+    background: #f5f5ff;
+    padding: 18px 10px;
+    border-radius: 17px;
+    text-align: center;
+}
+
+.world-progress-stats strong {
+    display: block;
+    color: #6556ce;
+    font-size: 27px;
+    margin-bottom: 5px;
+}
+
+.world-progress-stats span {
+    color: #7e8799;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* FOOTER */
+
+.discovery-footer {
+    text-align: center;
+    padding: 30px 15px;
+    color: #8993a4;
+    font-size: 13px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+    .world-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .discovery-welcome {
+        padding: 28px;
+    }
+}
+
+@media (max-width: 550px) {
+    .discovery-header {
+        padding: 13px 4%;
+    }
+
+    .discovery-logo {
+        font-size: 19px;
+    }
+
+    .discovery-back,
+    .discovery-star {
+        padding: 8px 11px;
+        font-size: 12px;
+    }
+
+    .discovery-main {
+        width: 92%;
+        margin-top: 20px;
+    }
+
+    .discovery-welcome {
+        padding: 25px 20px;
+    }
+
+    .welcome-character {
+        font-size: 75px;
+    }
+
+    .welcome-text p {
+        font-size: 13px;
+    }
+
+    .world-grid {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+    .world-image {
+        min-height: 145px;
+        font-size: 75px;
+    }
+
+    .world-progress-stats {
+        gap: 8px;
+    }
+
+    .world-progress-stats > div {
+        padding: 14px 5px;
+    }
+
+    .world-progress-stats strong {
+        font-size: 22px;
+    }
+
+    .world-progress-stats span {
+        font-size: 11px;
+    }
+}

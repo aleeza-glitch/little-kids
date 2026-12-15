@@ -1,0 +1,430 @@
+
+/* =====================================
+   LITTLE KIDS - OCEAN EXPLORER
+===================================== */
+
+.ocean-page {
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(180deg, #dff8ff, #e8eaff);
+    font-family: 'Poppins', 'Arial', sans-serif;
+    color: #344d70;
+}
+
+/* HEADER */
+
+.ocean-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 5%;
+    background: white;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+}
+
+.ocean-header h2 {
+    margin: 0;
+    color: #1684b9;
+    font-size: 22px;
+}
+
+.ocean-back {
+    text-decoration: none;
+    color: #167ba8;
+    background: #e1f6ff;
+    padding: 10px 16px;
+    border-radius: 25px;
+    font-weight: 700;
+}
+
+.ocean-stars {
+    background: #fff3c4;
+    color: #946c00;
+    padding: 10px 16px;
+    border-radius: 25px;
+    font-weight: 800;
+}
+
+/* MAIN */
+
+.ocean-container {
+    width: 92%;
+    max-width: 1050px;
+    margin: 30px auto;
+}
+
+/* MISSION PANEL */
+
+.ocean-mission {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background: linear-gradient(120deg, #85dcf3, #a6baff);
+    border-radius: 25px;
+    padding: 25px 35px;
+    box-shadow: 0 8px 20px rgba(60, 140, 190, 0.15);
+}
+
+.ocean-character {
+    font-size: 85px;
+    animation: dolphinSwim 2.5s ease-in-out infinite;
+}
+
+@keyframes dolphinSwim {
+    0%, 100% {
+        transform: translateY(0) rotate(-5deg);
+    }
+    50% {
+        transform: translateY(-12px) rotate(5deg);
+    }
+}
+
+.ocean-label {
+    color: #176b9b;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    margin: 0 0 7px;
+}
+
+.ocean-mission h1 {
+    font-size: 30px;
+    color: #155b91;
+    margin: 0 0 8px;
+}
+
+.ocean-mission p:last-child {
+    margin: 0;
+    color: #245f89;
+    line-height: 1.6;
+}
+
+/* GAME AREA */
+
+.ocean-game {
+    margin-top: 25px;
+    padding: 25px;
+    background: white;
+    border-radius: 25px;
+    box-shadow: 0 8px 22px rgba(50, 100, 150, 0.09);
+}
+
+.ocean-counter {
+    display: inline-block;
+    background: #e4f5ff;
+    color: #167baa;
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* UNDERWATER SCENE */
+
+.ocean-scene {
+    min-height: 400px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 22px;
+    border: 5px solid #a5e7f5;
+    background:
+        linear-gradient(
+            to bottom,
+            #75d8f4 0%,
+            #42b8e6 48%,
+            #167fbd 100%
+        );
+}
+
+/* SUN */
+
+.ocean-sun {
+    position: absolute;
+    top: 15px;
+    right: 35px;
+    font-size: 48px;
+    animation: sunGlow 3s ease-in-out infinite;
+}
+
+@keyframes sunGlow {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.12);
+    }
+}
+
+/* BUBBLES */
+
+.ocean-bubbles {
+    position: absolute;
+    top: 110px;
+    left: 45%;
+    font-size: 35px;
+    opacity: 0.65;
+    animation: bubbleFloat 3s ease-in-out infinite;
+}
+
+@keyframes bubbleFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+/* CORALS */
+
+.ocean-coral {
+    position: absolute;
+    bottom: 35px;
+    font-size: 65px;
+    pointer-events: none;
+}
+
+.coral-one {
+    left: 10px;
+}
+
+.coral-two {
+    right: 12px;
+}
+
+/* CLICKABLE SEA ANIMALS */
+
+.ocean-object {
+    position: absolute;
+    z-index: 2;
+    width: 78px;
+    height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid rgba(255,255,255,0.85);
+    border-radius: 50%;
+    background: rgba(255,255,255,0.22);
+    font-size: 48px;
+    cursor: pointer;
+    transition: transform 0.25s, background 0.25s;
+    box-shadow: 0 5px 15px rgba(0, 50, 100, 0.12);
+}
+
+.ocean-object:hover {
+    transform: scale(1.18);
+    background: rgba(255,255,255,0.65);
+}
+
+.ocean-object:focus-visible {
+    outline: 4px solid white;
+    outline-offset: 3px;
+}
+
+/* ANIMAL POSITIONS */
+
+.ocean-object[data-animal="1"] {
+    top: 65px;
+    left: 12%;
+}
+
+.ocean-object[data-animal="2"] {
+    top: 165px;
+    left: 40%;
+}
+
+.ocean-object[data-animal="3"] {
+    top: 265px;
+    left: 15%;
+}
+
+.ocean-object[data-animal="4"] {
+    top: 265px;
+    right: 15%;
+}
+
+.ocean-object[data-animal="5"] {
+    top: 65px;
+    right: 15%;
+}
+
+.ocean-object[data-animal="6"] {
+    top: 170px;
+    right: 12%;
+}
+
+/* OCEAN FLOOR */
+
+.ocean-ground {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 38px;
+    background: #e9d29a;
+    text-align: center;
+    font-size: 25px;
+    pointer-events: none;
+}
+
+/* FEEDBACK */
+
+.ocean-feedback {
+    text-align: center;
+    font-size: 17px;
+    font-weight: 700;
+    color: #1682b7;
+    min-height: 28px;
+    margin: 20px 0 12px;
+}
+
+.ocean-listen {
+    display: block;
+    margin: 0 auto;
+    border: none;
+    border-radius: 25px;
+    background: #e1f5ff;
+    color: #167baa;
+    padding: 12px 23px;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.ocean-listen:hover {
+    background: #c7ecff;
+}
+
+/* COMPLETION */
+
+.ocean-completion {
+    text-align: center;
+    background: #e1f9ff;
+    padding: 35px 20px;
+    margin-top: 25px;
+    border-radius: 25px;
+    box-shadow: 0 8px 20px rgba(50, 120, 160, 0.1);
+}
+
+.ocean-completion[hidden] {
+    display: none;
+}
+
+.ocean-completion > div {
+    font-size: 55px;
+}
+
+.ocean-completion h2 {
+    color: #147eb1;
+    font-size: 28px;
+}
+
+.ocean-completion p {
+    color: #55758a;
+}
+
+.ocean-completion button,
+.ocean-completion a {
+    display: inline-block;
+    margin: 8px;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 25px;
+    background: #1688bb;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .ocean-header {
+        flex-wrap: wrap;
+        padding: 13px;
+    }
+
+    .ocean-header h2 {
+        font-size: 17px;
+    }
+
+    .ocean-back,
+    .ocean-stars {
+        font-size: 12px;
+        padding: 8px 11px;
+    }
+
+    .ocean-container {
+        margin: 18px auto;
+    }
+
+    .ocean-mission {
+        padding: 20px;
+        gap: 12px;
+    }
+
+    .ocean-character {
+        font-size: 60px;
+    }
+
+    .ocean-mission h1 {
+        font-size: 22px;
+    }
+
+    .ocean-mission p:last-child {
+        font-size: 13px;
+    }
+
+    .ocean-game {
+        padding: 14px;
+    }
+
+    .ocean-scene {
+        min-height: 350px;
+    }
+
+    .ocean-object {
+        width: 58px;
+        height: 58px;
+        font-size: 35px;
+    }
+
+    .ocean-object[data-animal="1"] {
+        top: 55px;
+        left: 7%;
+    }
+
+    .ocean-object[data-animal="2"] {
+        top: 150px;
+        left: 39%;
+    }
+
+    .ocean-object[data-animal="3"] {
+        top: 245px;
+        left: 7%;
+    }
+
+    .ocean-object[data-animal="4"] {
+        top: 245px;
+        right: 7%;
+    }
+
+    .ocean-object[data-animal="5"] {
+        top: 55px;
+        right: 7%;
+    }
+
+    .ocean-object[data-animal="6"] {
+        top: 150px;
+        right: 7%;
+    }
+
+    .ocean-feedback {
+        font-size: 14px;
+    }
+}

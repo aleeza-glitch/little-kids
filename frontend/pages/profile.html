@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | Little Kids</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/animations.css">
+
+    <style>
+        .profile-container {
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 25px;
+        }
+
+        .profile-card {
+            background: white;
+            padding: 35px 25px;
+            border-radius: 25px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.09);
+        }
+
+        .profile-avatar {
+            font-size: 5rem;
+            margin-bottom: 10px;
+        }
+
+        .profile-card h1 {
+            color: #5941a9;
+            margin-bottom: 10px;
+        }
+
+        .profile-card p {
+            color: #666;
+        }
+
+        .profile-form {
+            margin-top: 25px;
+            text-align: left;
+        }
+
+        .profile-form label {
+            display: block;
+            margin: 15px 0 8px;
+            font-weight: bold;
+            color: #5941a9;
+        }
+
+        .profile-form input {
+            width: 100%;
+            padding: 14px;
+            border: 2px solid #e2dcf5;
+            border-radius: 12px;
+            font-size: 16px;
+            box-sizing: border-box;
+        }
+
+        .profile-form button,
+        .reset-profile-button {
+            width: 100%;
+            padding: 14px;
+            margin-top: 22px;
+            border: none;
+            border-radius: 25px;
+            background: #5941a9;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .profile-display {
+            margin-top: 25px;
+            padding: 20px;
+            background: #f2efff;
+            border-radius: 18px;
+        }
+
+        .profile-display h2 {
+            color: #5941a9;
+        }
+
+        .reset-profile-button {
+            background: #ff7675;
+        }
+
+        .profile-home {
+            display: inline-block;
+            margin-top: 20px;
+            text-decoration: none;
+            color: #5941a9;
+            font-weight: bold;
+        }
+
+        [hidden] {
+            display: none !important;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">🌈 Little Kids</div>
+    </header>
+
+    <main class="profile-container">
+
+        <section class="profile-card">
+
+            <div class="profile-avatar">🧒</div>
+
+            <h1>My Little Profile</h1>
+
+            <p id="childWelcome">
+                Let's create your profile! 🌟
+            </p>
+
+            <form id="profileForm" class="profile-form">
+
+                <label for="childName">What is your name?</label>
+
+                <input
+                    type="text"
+                    id="childName"
+                    placeholder="Enter your name"
+                    minlength="2"
+                    maxlength="30"
+                    required
+                >
+
+                <label for="childAge">How old are you?</label>
+
+                <input
+                    type="number"
+                    id="childAge"
+                    placeholder="Enter your age"
+                    min="3"
+                    max="8"
+                    required
+                >
+
+                <button type="submit">
+                    Save My Profile ⭐
+                </button>
+
+            </form>
+
+            <div id="profileDisplay" class="profile-display" hidden>
+
+                <h2>🎉 My Details</h2>
+
+                <p>
+                    My Name:
+                    <strong id="profileName"></strong>
+                </p>
+
+                <p>
+                    My Age:
+                    <strong id="profileAge"></strong>
+                </p>
+
+                <button
+                    type="button"
+                    class="reset-profile-button"
+                    id="resetProfileButton"
+                >
+                    Create New Profile
+                </button>
+
+            </div>
+
+            <a href="../index.html" class="profile-home">
+                ← Back to Home
+            </a>
+
+        </section>
+
+    </main>
+
+    <script src="../js/profile.js"></script>
+
+    <script>
+        const profileForm = document.getElementById("profileForm");
+
+        profileForm.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const name = document.getElementById("childName").value.trim();
+            const age = Number(document.getElementById("childAge").value);
+
+            if (name.length < 2 || age < 3 || age > 8) {
+                alert("Please enter a valid name and age between 3 and 8.");
+                return;
+            }
+
+            window.saveChildProfile(name, age);
+        });
+
+        document.getElementById("resetProfileButton")
+            .addEventListener("click", function() {
+
+                const confirmReset = confirm(
+                    "Do you want to create a new profile?"
+                );
+
+                if (confirmReset) {
+                    window.resetChildProfile();
+                }
+            });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,359 @@
+
+/* ==================================
+   LITTLE KIDS - BUTTERFLY GARDEN
+================================== */
+
+.butterfly-page {
+    min-height: 100vh;
+    background: linear-gradient(180deg, #fff4fb, #e6ffe9);
+    font-family: "Poppins", sans-serif;
+    padding-bottom: 40px;
+}
+
+.butterfly-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 18px 5%;
+    background: #ffffff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    flex-wrap: wrap;
+}
+
+.butterfly-header h1 {
+    color: #8e44ad;
+    font-size: 25px;
+}
+
+.back-button {
+    text-decoration: none;
+    color: #6c3483;
+    font-weight: bold;
+}
+
+.star-counter {
+    background: #fff0a8;
+    padding: 10px 18px;
+    border-radius: 25px;
+    font-weight: bold;
+    color: #8a6500;
+}
+
+.butterfly-container {
+    width: 92%;
+    max-width: 1050px;
+    margin: 30px auto;
+}
+
+.butterfly-mission {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #ffffff;
+    padding: 22px;
+    border-radius: 22px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+    margin-bottom: 25px;
+}
+
+.mission-character {
+    font-size: 65px;
+    animation: butterflyFloat 2s infinite ease-in-out;
+}
+
+.butterfly-mission h2 {
+    color: #8e44ad;
+    margin-bottom: 8px;
+}
+
+.butterfly-mission p {
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.butterfly-mission h3 {
+    color: #239b56;
+}
+
+/* Garden scene */
+
+.garden-scene {
+    min-height: 470px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 25px;
+    border: 6px solid #a8e6a1;
+    background: linear-gradient(
+        to bottom,
+        #8ed9ff 0%,
+        #c9f1ff 52%,
+        #a6e69b 52%,
+        #62c66b 100%
+    );
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.garden-title {
+    position: absolute;
+    top: 18px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: white;
+    color: #8e44ad;
+    font-weight: bold;
+    padding: 12px 22px;
+    border-radius: 30px;
+    white-space: nowrap;
+    z-index: 2;
+}
+
+.garden-sun {
+    position: absolute;
+    top: 75px;
+    right: 55px;
+    font-size: 65px;
+}
+
+.garden-cloud {
+    position: absolute;
+    font-size: 55px;
+}
+
+.cloud-one {
+    top: 85px;
+    left: 50px;
+}
+
+.cloud-two {
+    top: 145px;
+    right: 220px;
+}
+
+.garden-object {
+    position: absolute;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 55px;
+    transition: transform 0.25s ease;
+    z-index: 3;
+    padding: 8px;
+}
+
+.garden-object:hover {
+    transform: scale(1.3) rotate(12deg);
+}
+
+.garden-object:disabled {
+    cursor: default;
+    opacity: 0.45;
+    filter: grayscale(0.5);
+}
+
+.butterfly-one {
+    top: 155px;
+    left: 12%;
+}
+
+.butterfly-two {
+    top: 245px;
+    left: 34%;
+}
+
+.butterfly-three {
+    top: 150px;
+    left: 57%;
+}
+
+.butterfly-four {
+    top: 270px;
+    right: 12%;
+}
+
+.butterfly-five {
+    top: 175px;
+    right: 32%;
+}
+
+.bee-object {
+    top: 320px;
+    left: 48%;
+    font-size: 48px;
+}
+
+.garden-flower {
+    position: absolute;
+    bottom: 48px;
+    font-size: 55px;
+}
+
+.flower-one {
+    left: 8%;
+}
+
+.flower-two {
+    left: 30%;
+}
+
+.flower-three {
+    right: 30%;
+}
+
+.flower-four {
+    right: 8%;
+}
+
+.garden-grass {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: #54b95c;
+    text-align: center;
+    font-size: 30px;
+    padding: 8px;
+}
+
+/* Feedback */
+
+.butterfly-controls {
+    margin-top: 22px;
+    text-align: center;
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+}
+
+#butterflyFeedback {
+    font-size: 19px;
+    color: #6c3483;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.listen-button {
+    border: none;
+    background: #8e44ad;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.listen-button:hover {
+    background: #6c3483;
+}
+
+/* Completion */
+
+.butterfly-complete {
+    margin-top: 25px;
+    text-align: center;
+    padding: 30px 20px;
+    background: white;
+    border-radius: 25px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.complete-character {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+.butterfly-complete h2 {
+    color: #8e44ad;
+    margin-bottom: 12px;
+}
+
+.butterfly-complete p {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.butterfly-complete h3 {
+    color: #e6a700;
+    margin-bottom: 20px;
+}
+
+#butterflyPlayAgain,
+.discovery-link {
+    display: inline-block;
+    border: none;
+    text-decoration: none;
+    background: #27ae60;
+    color: white;
+    padding: 13px 22px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 7px;
+}
+
+.discovery-link {
+    background: #8e44ad;
+}
+
+#butterflyPlayAgain:hover,
+.discovery-link:hover {
+    opacity: 0.85;
+}
+
+@keyframes butterflyFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* Mobile responsive */
+
+@media (max-width: 600px) {
+
+    .butterfly-header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .butterfly-header h1 {
+        font-size: 21px;
+    }
+
+    .butterfly-mission {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .garden-scene {
+        min-height: 420px;
+    }
+
+    .garden-title {
+        font-size: 12px;
+        padding: 10px;
+    }
+
+    .garden-object {
+        font-size: 40px;
+    }
+
+    .garden-sun {
+        font-size: 45px;
+        right: 15px;
+    }
+
+    .garden-flower {
+        font-size: 38px;
+    }
+
+    .garden-cloud {
+        font-size: 38px;
+    }
+
+    #butterflyFeedback {
+        font-size: 16px;
+    }
+}

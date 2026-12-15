@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Learn Animals | Little Kids</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/animations.css">
+
+    <style>
+        .lesson-page {
+            max-width: 1200px;
+            margin: auto;
+            padding: 35px 20px 60px;
+            text-align: center;
+        }
+
+        .lesson-heading {
+            font-size: 38px;
+            color: #6c4ab6;
+            margin-bottom: 10px;
+        }
+
+        .lesson-description {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .home-button {
+            display: inline-block;
+            background: #6c4ab6;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+
+        .animals-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+        }
+
+        .animal-card {
+            min-height: 235px;
+            padding: 20px;
+            border: 3px solid #eee5fa;
+            border-radius: 25px;
+            background: #f3fff1;
+            cursor: pointer;
+            font-family: inherit;
+            transition: transform 0.25s, box-shadow 0.25s;
+        }
+
+        .animal-card:hover {
+            transform: translateY(-7px) scale(1.02);
+            box-shadow: 0 8px 20px #00000018;
+        }
+
+        .animal-emoji {
+            font-size: 75px;
+            margin-bottom: 12px;
+        }
+
+        .animal-name {
+            font-size: 24px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .listen-text {
+            display: block;
+            margin-top: 8px;
+            color: #777;
+            font-size: 14px;
+        }
+
+        @media (max-width: 900px) {
+            .animals-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (max-width: 650px) {
+            .animals-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .lesson-heading {
+                font-size: 29px;
+            }
+        }
+
+        @media (max-width: 380px) {
+            .animals-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="container header-content">
+            <a href="../index.html" class="logo">🌈 Little Kids</a>
+
+            <nav class="main-nav">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#learning">Learning</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="lesson-page">
+
+        <a href="../index.html" class="home-button">
+            ← Back to Home
+        </a>
+
+        <h1 class="lesson-heading">🐾 Let's Learn Animals!</h1>
+
+        <p class="lesson-description">
+            Meet lovely animals and learn their names.
+            Tap any animal to listen!
+        </p>
+
+        <div class="animals-grid" id="animalsGrid">
+            <!-- Animal cards will appear here -->
+        </div>
+
+    </main>
+
+    <script src="../js/api.js"></script>
+<script src="../js/audio.js"></script>
+<script src="../js/profile.js"></script>
+<script src="../js/progress.js"></script>
+<script src="../js/animals.js"></script>
+
+</body>
+</html>

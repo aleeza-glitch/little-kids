@@ -1,0 +1,159 @@
+
+/* ===================================
+   LITTLE KIDS - ANIMATIONS
+=================================== */
+
+/* Floating animation */
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+/* Gentle bouncing */
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* Fade in */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* Slide up */
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Pop in */
+@keyframes popIn {
+    0% {
+        opacity: 0;
+        transform: scale(0.7);
+    }
+
+    80% {
+        transform: scale(1.08);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Wiggle */
+@keyframes wiggle {
+    0%, 100% {
+        transform: rotate(0deg);
+    }
+
+    25% {
+        transform: rotate(-5deg);
+    }
+
+    75% {
+        transform: rotate(5deg);
+    }
+}
+
+/* Hero animations */
+.hero-content {
+    animation: slideUp 0.8s ease both;
+}
+
+.hero-image {
+    animation: popIn 0.9s ease both;
+}
+
+.hero-emoji {
+    animation: float 3s ease-in-out infinite;
+}
+
+/* Floating decorations */
+.floating-emoji {
+    animation: float 3s ease-in-out infinite;
+}
+
+/* Category cards */
+.category-card {
+    animation: slideUp 0.7s ease both;
+}
+
+.category-card:nth-child(2) {
+    animation-delay: 0.1s;
+}
+
+.category-card:nth-child(3) {
+    animation-delay: 0.2s;
+}
+
+.category-card:nth-child(4) {
+    animation-delay: 0.3s;
+}
+
+.category-card:nth-child(5) {
+    animation-delay: 0.4s;
+}
+
+.category-card:nth-child(6) {
+    animation-delay: 0.5s;
+}
+
+.category-card:nth-child(7) {
+    animation-delay: 0.6s;
+}
+
+.category-card:nth-child(8) {
+    animation-delay: 0.7s;
+}
+
+/* Games section */
+.games-content {
+    animation: fadeIn 1s ease both;
+}
+
+.games-emoji {
+    animation: bounce 2.5s ease-in-out infinite;
+}
+
+/* Buttons */
+.primary-btn:hover {
+    animation: wiggle 0.4s ease;
+}
+
+/* Accessibility: reduce motion */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}

@@ -1,0 +1,424 @@
+
+/* =====================================
+   LITTLE KIDS - TOY ROOM ADVENTURE
+===================================== */
+
+.toy-room-page {
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(180deg, #fff2df, #eaf6ff);
+    font-family: 'Poppins', 'Arial', sans-serif;
+    color: #46516b;
+}
+
+/* HEADER */
+
+.toy-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 5%;
+    background: white;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+}
+
+.toy-header h2 {
+    margin: 0;
+    color: #7654c8;
+    font-size: 22px;
+}
+
+.toy-back {
+    text-decoration: none;
+    color: #6555b7;
+    background: #f0edff;
+    padding: 10px 16px;
+    border-radius: 25px;
+    font-weight: 700;
+}
+
+.toy-stars {
+    background: #fff3c4;
+    color: #946c00;
+    padding: 10px 16px;
+    border-radius: 25px;
+    font-weight: 800;
+}
+
+/* MAIN */
+
+.toy-container {
+    width: 92%;
+    max-width: 1050px;
+    margin: 30px auto;
+}
+
+/* MISSION PANEL */
+
+.toy-mission {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background: linear-gradient(120deg, #ffbdce, #ffdca8);
+    border-radius: 25px;
+    padding: 25px 35px;
+    box-shadow: 0 8px 20px rgba(200, 130, 120, 0.12);
+}
+
+.toy-character {
+    font-size: 85px;
+    animation: teddyBounce 2s ease-in-out infinite;
+}
+
+@keyframes teddyBounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.toy-label {
+    color: #9b5873;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    margin: 0 0 7px;
+}
+
+.toy-mission h1 {
+    font-size: 30px;
+    color: #70436b;
+    margin: 0 0 8px;
+}
+
+.toy-mission p:last-child {
+    margin: 0;
+    color: #79566b;
+    line-height: 1.6;
+}
+
+/* GAME AREA */
+
+.toy-game {
+    margin-top: 25px;
+    padding: 25px;
+    background: white;
+    border-radius: 25px;
+    box-shadow: 0 8px 22px rgba(70, 90, 130, 0.09);
+}
+
+.toy-counter {
+    display: inline-block;
+    background: #f0edff;
+    color: #6551bd;
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* TOY ROOM SCENE */
+
+.toy-scene {
+    min-height: 390px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 22px;
+    border: 5px solid #f4d7b3;
+    background:
+        linear-gradient(
+            to bottom,
+            #bde8ff 0%,
+            #d8f1ff 65%,
+            #eac18f 65%,
+            #d9a873 100%
+        );
+}
+
+/* WINDOW */
+
+.toy-window {
+    position: absolute;
+    top: 18px;
+    right: 30px;
+    width: 95px;
+    height: 90px;
+    background: #e7faff;
+    border: 8px solid #ffffff;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* TOY SHELF */
+
+.toy-shelf {
+    position: absolute;
+    top: 145px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 75%;
+    padding: 10px;
+    background: #b9784c;
+    border-top: 10px solid #e5aa72;
+    border-bottom: 7px solid #8e5738;
+    border-radius: 7px;
+    text-align: center;
+    font-size: 30px;
+}
+
+/* CLICKABLE TOYS */
+
+.toy-object {
+    position: absolute;
+    z-index: 2;
+    width: 76px;
+    height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid rgba(255,255,255,0.9);
+    border-radius: 22px;
+    background: rgba(255,255,255,0.8);
+    font-size: 45px;
+    cursor: pointer;
+    box-shadow: 0 5px 12px rgba(70, 70, 100, 0.13);
+    transition: transform 0.2s, background 0.2s;
+}
+
+.toy-object:hover {
+    transform: scale(1.15);
+    background: white;
+}
+
+.toy-object:focus-visible {
+    outline: 4px solid #7654c8;
+    outline-offset: 3px;
+}
+
+/* TOY POSITIONS */
+
+.toy-object[data-toy="1"] {
+    top: 35px;
+    left: 12%;
+}
+
+.toy-object[data-toy="2"] {
+    top: 225px;
+    left: 13%;
+}
+
+.toy-object[data-toy="3"] {
+    top: 220px;
+    left: 43%;
+}
+
+.toy-object[data-toy="4"] {
+    top: 225px;
+    right: 12%;
+}
+
+.toy-object[data-toy="5"] {
+    top: 35px;
+    left: 45%;
+}
+
+.toy-object[data-toy="6"] {
+    top: 35px;
+    right: 15%;
+}
+
+/* RUG */
+
+.toy-rug {
+    position: absolute;
+    bottom: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 190px;
+    height: 35px;
+    background: #e88caa;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 20px;
+    opacity: 0.9;
+}
+
+/* FEEDBACK */
+
+.toy-feedback {
+    text-align: center;
+    font-size: 17px;
+    font-weight: 700;
+    color: #6554b9;
+    min-height: 28px;
+    margin: 20px 0 12px;
+}
+
+.toy-listen {
+    display: block;
+    margin: 0 auto;
+    border: none;
+    border-radius: 25px;
+    background: #e9e4ff;
+    color: #6652bc;
+    padding: 12px 23px;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.toy-listen:hover {
+    background: #d9d0ff;
+}
+
+/* COMPLETION */
+
+.toy-completion {
+    text-align: center;
+    background: #fff5c9;
+    padding: 35px 20px;
+    margin-top: 25px;
+    border-radius: 25px;
+    box-shadow: 0 8px 20px rgba(150, 120, 50, 0.1);
+}
+
+.toy-completion[hidden] {
+    display: none;
+}
+
+.toy-completion > div {
+    font-size: 55px;
+}
+
+.toy-completion h2 {
+    color: #7955bd;
+    font-size: 28px;
+}
+
+.toy-completion p {
+    color: #776a61;
+}
+
+.toy-completion button,
+.toy-completion a {
+    display: inline-block;
+    margin: 8px;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 25px;
+    background: #7654c8;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+    .toy-header {
+        flex-wrap: wrap;
+        padding: 13px;
+    }
+
+    .toy-header h2 {
+        font-size: 17px;
+    }
+
+    .toy-back,
+    .toy-stars {
+        font-size: 12px;
+        padding: 8px 11px;
+    }
+
+    .toy-container {
+        margin: 18px auto;
+    }
+
+    .toy-mission {
+        padding: 20px;
+        gap: 12px;
+    }
+
+    .toy-character {
+        font-size: 60px;
+    }
+
+    .toy-mission h1 {
+        font-size: 22px;
+    }
+
+    .toy-mission p:last-child {
+        font-size: 13px;
+    }
+
+    .toy-game {
+        padding: 14px;
+    }
+
+    .toy-scene {
+        min-height: 350px;
+    }
+
+    .toy-object {
+        width: 58px;
+        height: 58px;
+        font-size: 34px;
+        border-radius: 17px;
+    }
+
+    .toy-object[data-toy="1"] {
+        top: 35px;
+        left: 7%;
+    }
+
+    .toy-object[data-toy="2"] {
+        top: 215px;
+        left: 7%;
+    }
+
+    .toy-object[data-toy="3"] {
+        top: 215px;
+        left: 39%;
+    }
+
+    .toy-object[data-toy="4"] {
+        top: 215px;
+        right: 7%;
+    }
+
+    .toy-object[data-toy="5"] {
+        top: 35px;
+        left: 39%;
+    }
+
+    .toy-object[data-toy="6"] {
+        top: 35px;
+        right: 7%;
+    }
+
+    .toy-shelf {
+        top: 125px;
+        font-size: 22px;
+    }
+
+    .toy-window {
+        width: 65px;
+        height: 65px;
+        font-size: 25px;
+        right: 10px;
+    }
+
+    .toy-feedback {
+        font-size: 14px;
+    }
+}
